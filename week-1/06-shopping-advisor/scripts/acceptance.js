@@ -4,11 +4,10 @@ import { createShoppingAgent } from "../src/agent.js";
 import { createShoppingAdvisor } from "../src/advisor.js";
 import { createModel, createSearchTool } from "../src/model.js";
 import { recordingLog, runCases } from "./run-cases.js";
-import { bridgeModel, bridgeUrl } from "./bridge.js";
 
 const config = readConfig(["GEMINI_API_KEY", "GEMINI_MODEL", "TAVILY_API_KEY"]);
 const log = recordingLog();
-const app = createApp({ advise: createShoppingAdvisor({ agent: createShoppingAgent(bridgeUrl ? await bridgeModel() : createModel(config), createSearchTool(config)), log }), log });
+const app = createApp({ advise: createShoppingAdvisor({ agent: createShoppingAgent(createModel(config), createSearchTool(config)), log }), log });
 
 const says = (...patterns) => (status, body) => status === 200 && patterns.every((re) => re.test(body?.response ?? ""));
 

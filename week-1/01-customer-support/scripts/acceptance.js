@@ -2,12 +2,11 @@ import { readConfig } from "../src/config.js";
 import { createApp } from "../src/app.js";
 import { createReplyGenerator } from "../src/gemini.js";
 import { recordingLog, runCases } from "./run-cases.js";
-import { bridgeClient, bridgeUrl } from "./bridge.js";
 
 const config = readConfig(["GEMINI_API_KEY", "GEMINI_MODEL"]);
 const log = recordingLog();
 const app = createApp({
-  generateReply: createReplyGenerator({ apiKey: config.GEMINI_API_KEY, model: config.GEMINI_MODEL, ...(bridgeUrl ? { client: bridgeClient() } : {}) }),
+  generateReply: createReplyGenerator({ apiKey: config.GEMINI_API_KEY, model: config.GEMINI_MODEL }),
   log,
 });
 

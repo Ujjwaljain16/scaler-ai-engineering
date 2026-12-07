@@ -4,11 +4,10 @@ import { createCareerAgent } from "../src/agent.js";
 import { createCareerAnalyst } from "../src/analyst.js";
 import { createModel, createSearchTool } from "../src/model.js";
 import { recordingLog, runCases } from "./run-cases.js";
-import { bridgeModel, bridgeUrl } from "./bridge.js";
 
 const config = readConfig(["GEMINI_API_KEY", "GEMINI_MODEL", "TAVILY_API_KEY"]);
 const log = recordingLog();
-const model = bridgeUrl ? await bridgeModel() : createModel(config);
+const model = createModel(config);
 const app = createApp({ analyze: createCareerAnalyst({ agent: createCareerAgent(model, createSearchTool(config)), log }), log });
 
 // The "search failure" row needs a broken search on purpose: same app, Tavily key replaced with an invalid one.

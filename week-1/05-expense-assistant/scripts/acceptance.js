@@ -5,11 +5,10 @@ import { createLedger } from "../src/ledger.js";
 import { monthlyBudget, starterExpenses } from "../src/data.js";
 import { createModel } from "../src/model.js";
 import { recordingLog, runCases } from "./run-cases.js";
-import { bridgeModel, bridgeUrl } from "./bridge.js";
 
 const config = readConfig(["GEMINI_API_KEY", "GEMINI_MODEL"]);
 const log = recordingLog();
-const app = createApp({ agent: createExpenseAgent(bridgeUrl ? await bridgeModel() : createModel(config), createLedger(starterExpenses, monthlyBudget)), log });
+const app = createApp({ agent: createExpenseAgent(createModel(config), createLedger(starterExpenses, monthlyBudget)), log });
 
 // Accepts "13,500", "13500" or "13 500".
 const amount = (n) => new RegExp(`\\b${String(n).replace(/(\d)(?=(\d{3})+$)/g, "$1[, ]?")}\\b`);

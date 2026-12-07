@@ -3,11 +3,10 @@ import { createApp } from "../src/app.js";
 import { createEvaluator } from "../src/evaluator.js";
 import { createModel } from "../src/model.js";
 import { recordingLog, runCases } from "./run-cases.js";
-import { bridgeModel, bridgeUrl } from "./bridge.js";
 
 const config = readConfig(["GEMINI_API_KEY", "GEMINI_MODEL"]);
 const log = recordingLog();
-const app = createApp({ evaluate: createEvaluator({ llm: bridgeUrl ? await bridgeModel({ modelKwargs: { response_format: { type: "json_object" } } }) : createModel(config), log }), log });
+const app = createApp({ evaluate: createEvaluator({ llm: createModel(config), log }), log });
 
 const score = (body) => Number(body?.response?.match(/^Score: (\d+)\/10/m)?.[1] ?? NaN);
 const base = { topic: "JavaScript", difficulty: "beginner", question: "What is a closure in JavaScript?" };

@@ -29,8 +29,6 @@ export async function runCases({ title, app, log, path, cases: allCases, outFile
   // so the full report is not overwritten.
   const only = (process.env.ACCEPTANCE_ONLY ?? "").split(",").map(Number).filter(Boolean);
   const cases = allCases.map((c, i) => ({ ...c, n: i + 1 })).filter((c) => !only.length || only.includes(c.n));
-  // Runs through MODEL_BRIDGE_URL are not Gemini runs: keep them in their own files.
-  if (process.env.MODEL_BRIDGE_URL) outFile = outFile.replace(/\.md$/, "-claude-session.md");
   if (only.length) outFile = outFile.replace(/\.md$/, "-rerun.md");
   const server = app.listen(0);
   // Node cuts requests off at 5 minutes by default; a slow model answering an agent question can take longer.
@@ -87,7 +85,7 @@ function render(title, path, results) {
   const out = [
     `# Acceptance run: ${title}`,
     "",
-    `Run at ${new Date().toISOString()} against \`POST ${path}\` with the real model \`${process.env.MODEL_BRIDGE_URL ? (process.env.MODEL_LABEL ?? "claude-session") : process.env.GEMINI_MODEL}\`.`,
+    `Run at ${new Date().toISOString()} against \`POST ${path}\` with the real model \`${process.env.GEMINI_MODEL}\`.`,
     "PASS/FAIL is a mechanical check of a fact; *review* means judge the wording against the expected behaviour.",
     "",
     "| # | Scenario | Expected | HTTP | Check | Time |",

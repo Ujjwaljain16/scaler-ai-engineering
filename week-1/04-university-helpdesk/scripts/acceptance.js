@@ -3,11 +3,10 @@ import { createApp } from "../src/app.js";
 import { createHelpdeskAgent } from "../src/agent.js";
 import { createModel } from "../src/model.js";
 import { recordingLog, runCases } from "./run-cases.js";
-import { bridgeModel, bridgeUrl } from "./bridge.js";
 
 const config = readConfig(["GEMINI_API_KEY", "GEMINI_MODEL"]);
 const log = recordingLog();
-const app = createApp({ agent: createHelpdeskAgent(bridgeUrl ? await bridgeModel() : createModel(config)), log });
+const app = createApp({ agent: createHelpdeskAgent(createModel(config)), log });
 
 const says = (...patterns) => (status, body) => status === 200 && patterns.every((re) => re.test(body?.response ?? ""));
 
