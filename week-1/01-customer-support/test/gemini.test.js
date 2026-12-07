@@ -35,31 +35,6 @@ test("network/SDK error is wrapped as an UpstreamError", async () => {
   await assert.rejects(generate({ systemInstruction: "", userPrompt: "" }), (err) => err instanceof UpstreamError && err.cause.message === "ECONNRESET");
 });
 
-test("with several keys, a key out of quota is skipped and the reply comes from the next key", async () => {
-  const used = [];
-  const createClient = (key) =>
-    fakeClient(async () => {
-      used.push(key);
-      if (key === "k1") throw Object.assign(new Error('{"error":{"code":429,"status":"RESOURCE_EXHAUSTED"}}'), { status: 429 });
-      return { text: "ok" };
-    });
-  const generate = createReplyGenerator({ apiKey: "k1,k2", model: "m", createClient, log: { warn() {} } });
-  assert.equal(await generate({ systemInstruction: "", userPrompt: "" }), "ok");
-  assert.deepEqual(used, ["k1", "k2"]);
-});
-
-test("with several keys, an error unrelated to the key is not retried on the others", async () => {
-  const used = [];
-  const createClient = (key) =>
-    fakeClient(async () => {
-      used.push(key);
-      throw Object.assign(new Error("overloaded"), { status: 503 });
-    });
-  const generate = createReplyGenerator({ apiKey: "k1,k2", model: "m", createClient, log: { warn() {} } });
-  await assert.rejects(generate({ systemInstruction: "", userPrompt: "" }), (err) => err instanceof UpstreamError && err.cause.status === 503);
-  assert.deepEqual(used, ["k1"]);
-});
-
 test("system instruction contains every policy verbatim", () => {
   for (const p of POLICIES) assert.ok(SYSTEM_INSTRUCTION.includes(p.text), p.id);
 });

@@ -1,7 +1,7 @@
 <#
   Writes a .env into all six assignment folders.
-  - Asks for the Gemini key or keys (comma-separated; the apps rotate them) and optionally the Tavily key, without echoing them.
-  - Checks every Gemini key, then asks Google which models the first key can use and picks the newest stable Flash model
+  - Asks for the Gemini key (and optionally the Tavily key) without echoing them.
+  - Asks Google which models this key can use and picks the newest stable Flash model
     (an exact "gemini-<version>-flash" id: previews, -lite and -image variants are skipped).
   - Keys are sent only to Google in a request header, never in a URL, and are never printed.
 
@@ -28,22 +28,16 @@ function Read-Secret([string]$prompt) {
   finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr) }
 }
 
-$geminiKey = Read-Secret "Gemini API key, or several separated by commas (input hidden)"
-$geminiKeys = @($geminiKey -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ } | Select-Object -Unique)
-if (-not $geminiKeys.Count) { throw "No Gemini key entered." }
-$geminiKey = $geminiKeys -join ','
+$geminiKey = Read-Secret "Gemini API key (input hidden)"
+if (-not $geminiKey) { throw "No Gemini key entered." }
 $tavilyKey = Read-Secret "Tavily API key for 03 and 06 (input hidden, Enter to skip)"
 
-Write-Host "Checking $($geminiKeys.Count) Gemini key(s) and listing models..."
-$list = $null
-for ($i = 0; $i -lt $geminiKeys.Count; $i++) {
-  try {
-    $keyList = Invoke-RestMethod -Uri "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000" `
-      -Headers @{ "x-goog-api-key" = $geminiKeys[$i] }
-  } catch {
-    throw "Google rejected key $($i + 1) (bad key, or the Generative Language API is not enabled for it). $($_.Exception.Message)"
-  }
-  if (-not $list) { $list = $keyList }
+Write-Host "Checking the key and listing models..."
+try {
+  $list = Invoke-RestMethod -Uri "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000" `
+    -Headers @{ "x-goog-api-key" = $geminiKey }
+} catch {
+  throw "Google rejected the request (bad key, or the Generative Language API is not enabled for it). $($_.Exception.Message)"
 }
 
 $stableFlash = @(
