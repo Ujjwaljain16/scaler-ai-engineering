@@ -31,14 +31,13 @@ PASS is an automatic check of a fact or status code. "Reviewed" rows have no aut
 The screenshots in this table are renders of the report files; long blocks are shortened in the images. Postman captures
 are listed in the next section.
 
-**Offline tests:** 168 tests across the six folders, 0 failures, no keys or network needed.
+**Offline tests:** 108 tests across the six folders, 0 failures, no keys or network needed.
 
 ### Other files in `evidence/`
 
 | File | What it is |
 |---|---|
 | `acceptance-gemini-3.6-flash.md` | Earlier Gemini 3.6 Flash run, kept for history. Many rows are 502 because of free-tier quota and timeouts |
-| `acceptance-claude-session*.md` / `.png` | Runs where **Claude stood in for Gemini** through `scripts/bridge.js`. They exercise the app code, tools and guards. They are **not** Gemini output |
 
 ## Postman screenshots
 
@@ -69,8 +68,6 @@ names in [week-1.postman_collection.json](week-1.postman_collection.json). Each 
   - All money maths in 05 and 06 is plain JavaScript.
   - 02 validates the model's JSON (score, verdict, fields) before rendering a fixed format.
 - **Prompt-injection handling:** user text sits in labelled blocks it cannot close, and is declared to be data.
-- **Several Gemini keys (optional):** `GEMINI_API_KEY` accepts a comma-separated list (`src/lib/keyPool.js`). Google's API
-  terms forbid circumventing usage limits; the Gemini results above used one key.
 
 ## Problems found by testing and fixed
 
@@ -89,7 +86,7 @@ names in [week-1.postman_collection.json](week-1.postman_collection.json). Each 
 powershell -ExecutionPolicy Bypass -File .\setup-env.ps1 -Model gemini-3.5-flash-lite
 ```
 
-The script asks for the keys without echoing them and writes every folder's `.env`. Without `-Model` it picks the newest
+The script asks for the Gemini and Tavily keys without echoing them and writes every folder's `.env`. Without `-Model` it picks the newest
 stable Flash model your key lists. Then, in any folder:
 
 ```bash
