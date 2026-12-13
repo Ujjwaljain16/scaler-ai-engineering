@@ -1,0 +1,55 @@
+{
+  "scenario": "week3/02: stable UUID per chat, New Chat, switching and loading guard",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "23b8c2cd-a790-42c0-aa59-d9d9d7488dc4",
+        "prompt": "I prefer JavaScript"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "23b8c2cd-a790-42c0-aa59-d9d9d7488dc4",
+        "response": "Synthetic response for browser verification"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "23b8c2cd-a790-42c0-aa59-d9d9d7488dc4",
+        "prompt": "Simplify the previous example"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "23b8c2cd-a790-42c0-aa59-d9d9d7488dc4",
+        "response": "Synthetic response for browser verification"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "441a5033-3030-481a-9a88-706b2e510acd",
+        "prompt": "I prefer Python"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "441a5033-3030-481a-9a88-706b2e510acd",
+        "response": "Synthetic response for browser verification"
+      }
+    }
+  ]
+}

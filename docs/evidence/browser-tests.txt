@@ -1,0 +1,20 @@
+
+Running 11 tests using 1 worker
+
+  ok  1 test\browser\workspaces.spec.js:45:1 › week3/03: Mongo history reopens after browser refresh and isolates new chats (1.5s)
+  ok  2 test\browser\workspaces.spec.js:66:1 › week3/02: stable UUID per chat, New Chat, switching and loading guard (1.6s)
+  ok  3 test\browser\workspaces.spec.js:92:1 › week3/02: 502 displays error without fabricating messages; empty input blocked (791ms)
+  ok  4 test\browser\workspaces.spec.js:104:1 › week3/02: refresh drops local list; clear removes selected transcript (1.0s)
+  ok  5 test\browser\workspaces.spec.js:116:1 › week3/02: two new chats have distinct UUIDs and blank transcripts (540ms)
+  ok  6 test\browser\workspaces.spec.js:125:1 › week3/02: switching back then sending uses the original chat ID (1.6s)
+  ok  7 test\browser\workspaces.spec.js:146:1 › week2/02 bonus: coding selector is sent for generation and evaluation, then retained in history (1.6s)
+  ok  8 test\browser\workspaces.spec.js:168:1 › week2/01: preview, regenerate, editable confirmation and saved plan (1.3s)
+  ok  9 test\browser\workspaces.spec.js:180:1 › week2/02: profile creation, questions and persisted feedback on refresh (1.7s)
+  ok 10 test\browser\workspaces.spec.js:202:1 › week2/03: draft remains unapproved until edited and explicitly approved (1.3s)
+  ok 11 test\browser\workspaces.spec.js:222:1 › week2/03: page refresh restores both approved feedback and a second draft (1.3s)
+
+  11 passed (21.1s)
+[WebServer] (node:26576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:34468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

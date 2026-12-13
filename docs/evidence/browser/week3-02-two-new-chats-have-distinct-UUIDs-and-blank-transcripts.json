@@ -1,0 +1,16 @@
+{
+  "scenario": "week3/02: two new chats have distinct UUIDs and blank transcripts",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    }
+  ]
+}

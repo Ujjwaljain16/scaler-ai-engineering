@@ -1,0 +1,41 @@
+{
+  "name": "scaler-ai-engineering",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "week-2",
+    "week-3"
+  ],
+  "scripts": {
+    "week2:api": "node week-2/src/server.js",
+    "week2:ui": "vite week-2 --host 127.0.0.1 --port 5172",
+    "week3:api": "node week-3/src/server.js",
+    "week3:ui": "vite week-3 --host 127.0.0.1 --port 5173",
+    "seed": "node week-2/scripts/seed.js",
+    "test": "node --test test/*.test.js",
+    "build": "vite build week-2 && vite build week-3",
+    "test:browser": "playwright test",
+    "acceptance": "node scripts/acceptance.js",
+    "db:local": "node scripts/local-mongo.js",
+    "format:check": "prettier --check \"{shared,scripts,test,week-2,week-3}/**/*.{js,jsx,css,json,html}\" package.json playwright.config.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "mongodb-memory-server": "^10.0.0",
+    "prettier": "^3.10.2",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

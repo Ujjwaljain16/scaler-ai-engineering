@@ -1,0 +1,52 @@
+@base = http://127.0.0.1:3300/api
+
+### Current milestone
+GET {{base}}/mode
+
+### Chat A first turn
+POST {{base}}/tutor/chat
+Content-Type: application/json
+
+{"conversationId":"synthetic-A","prompt":"My preferred language is JavaScript. Give a tiny closure example."}
+
+### Chat B first turn
+POST {{base}}/tutor/chat
+Content-Type: application/json
+
+{"conversationId":"synthetic-B","prompt":"My preferred language is Python."}
+
+### A follow-up
+POST {{base}}/tutor/chat
+Content-Type: application/json
+
+{"conversationId":"synthetic-A","prompt":"Which language do I prefer? Simplify the previous example."}
+
+### B follow-up must not include A's history
+POST {{base}}/tutor/chat
+Content-Type: application/json
+
+{"conversationId":"synthetic-B","prompt":"Which language do I prefer?"}
+
+### Invalid ID (400)
+POST {{base}}/tutor/chat
+Content-Type: application/json
+
+{"conversationId":"bad id","prompt":"Hello"}
+
+### Blank prompt (400)
+POST {{base}}/tutor/chat
+Content-Type: application/json
+
+{"conversationId":"synthetic-A","prompt":" "}
+
+### Clear A only (204)
+DELETE {{base}}/tutor/conversations/synthetic-A
+
+### Mongo mode only; no model invocation
+GET {{base}}/conversations
+
+### Mongo mode; repeat after API restart
+GET {{base}}/conversations/synthetic-B/messages
+
+### Mongo unknown ID (404)
+GET {{base}}/conversations/unknown/messages

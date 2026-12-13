@@ -1,0 +1,45 @@
+{
+  "scenario": "week3/02: refresh drops local list; clear removes selected transcript",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "282a64d8-9ffd-41f6-882d-6f1a97156168",
+        "prompt": "Transient synthetic chat"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "282a64d8-9ffd-41f6-882d-6f1a97156168",
+        "response": "Synthetic response for browser verification"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/tutor/conversations/282a64d8-9ffd-41f6-882d-6f1a97156168",
+      "request": null,
+      "status": 204,
+      "response": null
+    },
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    }
+  ]
+}

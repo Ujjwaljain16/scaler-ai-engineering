@@ -1,0 +1,55 @@
+{
+  "scenario": "week3/02: switching back then sending uses the original chat ID",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "prompt": "Synthetic original A"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "response": "Synthetic response for browser verification"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "68316c44-4f3c-41e8-8e1e-f53f40093f78",
+        "prompt": "Synthetic separate B"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "68316c44-4f3c-41e8-8e1e-f53f40093f78",
+        "response": "Synthetic response for browser verification"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "prompt": "Follow up A"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "response": "Synthetic response for browser verification"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "scenario": "week2/01: preview, regenerate, editable confirmation and saved plan",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/goals",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd04297",
+          "title": "React foundations (synthetic)",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:11:10.319Z",
+          "deadline": "2026-12-17T14:11:10.316Z",
+          "hoursPerDay": 1.5,
+          "proficiency": "Beginner",
+          "topics": [
+            "Hooks",
+            "Routing",
+            "Redux"
+          ],
+          "updatedAt": "2026-12-13T14:11:10.319Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans/preview",
+      "request": {
+        "goalId": "6b1ea77e1fc3965e5dd04297"
+      },
+      "status": 200,
+      "response": {
+        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "days": 5,
+        "availableHours": 7.5,
+        "generatedPlan": "Synthetic response for browser verification",
+        "goalVersion": "2026-12-13T14:11:10.319Z",
+        "previewId": "42adeb89-0d44-4f43-aaec-271a1967cbeb"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans/preview",
+      "request": {
+        "goalId": "6b1ea77e1fc3965e5dd04297"
+      },
+      "status": 200,
+      "response": {
+        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "days": 5,
+        "availableHours": 7.5,
+        "generatedPlan": "Synthetic response for browser verification",
+        "goalVersion": "2026-12-13T14:11:10.319Z",
+        "previewId": "e6ab5bec-28f9-485f-a926-d4dbd319b140"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans/confirm",
+      "request": {
+        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "goalVersion": "2026-12-13T14:11:10.319Z",
+        "previewId": "e6ab5bec-28f9-485f-a926-d4dbd319b140",
+        "generatedPlan": "Learner-approved synthetic plan"
+      },
+      "status": 201,
+      "response": {
+        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "generatedPlan": "Learner-approved synthetic plan",
+        "source": "ai",
+        "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
+        "_id": "6b1ea78b02752746af34f440",
+        "createdAt": "2026-12-13T14:11:23.138Z",
+        "updatedAt": "2026-12-13T14:11:23.138Z",
+        "__v": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/goals",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd04297",
+          "title": "React foundations (synthetic)",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:11:10.319Z",
+          "deadline": "2026-12-17T14:11:10.316Z",
+          "hoursPerDay": 1.5,
+          "proficiency": "Beginner",
+          "topics": [
+            "Hooks",
+            "Routing",
+            "Redux"
+          ],
+          "updatedAt": "2026-12-13T14:11:10.319Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea78b02752746af34f440",
+          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "generatedPlan": "Learner-approved synthetic plan",
+          "source": "ai",
+          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
+          "createdAt": "2026-12-13T14:11:23.138Z",
+          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "__v": 0
+        }
+      ]
+    }
+  ]
+}

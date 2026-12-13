@@ -1,0 +1,309 @@
+{
+  "scenario": "week2/03: page refresh restores both approved feedback and a second draft",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/goals",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd04297",
+          "title": "React foundations (synthetic)",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:11:10.319Z",
+          "deadline": "2026-12-17T14:11:10.316Z",
+          "hoursPerDay": 1.5,
+          "proficiency": "Beginner",
+          "topics": [
+            "Hooks",
+            "Routing",
+            "Redux"
+          ],
+          "updatedAt": "2026-12-13T14:11:10.319Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea78b02752746af34f440",
+          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "generatedPlan": "Learner-approved synthetic plan",
+          "source": "ai",
+          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
+          "createdAt": "2026-12-13T14:11:23.138Z",
+          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "__v": 0
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/rubrics",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd0429e",
+          "title": "Synthetic Express assignment",
+          "__v": 0,
+          "assignmentInstructions": "Build a validated Express endpoint with controlled failures.",
+          "createdAt": "2026-12-13T14:11:10.435Z",
+          "criteria": [
+            {
+              "name": "Functionality",
+              "description": "Assess supplied evidence of functionality. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f434"
+            },
+            {
+              "name": "Validation",
+              "description": "Assess supplied evidence of validation. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f435"
+            },
+            {
+              "name": "Error handling",
+              "description": "Assess supplied evidence of error handling. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f436"
+            },
+            {
+              "name": "Code organization",
+              "description": "Assess supplied evidence of code organization. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f437"
+            }
+          ],
+          "updatedAt": "2026-12-13T14:11:10.435Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd042a0",
+          "projectName": "Synthetic task API",
+          "__v": 0,
+          "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
+          "createdAt": "2026-12-13T14:11:10.448Z",
+          "rubricId": "6b1ea77e1fc3965e5dd0429e",
+          "status": "reviewed",
+          "summary": "A task endpoint validates a required title. No execution evidence supplied.",
+          "updatedAt": "2026-12-13T14:11:26.069Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea78d02752746af34f444",
+          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "draftFeedback": "Synthetic response for browser verification",
+          "status": "approved",
+          "createdAt": "2026-12-13T14:11:25.849Z",
+          "updatedAt": "2026-12-13T14:11:26.064Z",
+          "__v": 0,
+          "finalFeedback": "Instructor-approved browser feedback"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "request": {},
+      "status": 201,
+      "response": {
+        "submissionId": "6b1ea77e1fc3965e5dd042a0",
+        "draftFeedback": "Synthetic response for browser verification",
+        "status": "draft",
+        "_id": "6b1ea78f02752746af34f445",
+        "createdAt": "2026-12-13T14:11:27.260Z",
+        "updatedAt": "2026-12-13T14:11:27.260Z",
+        "__v": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd042a0",
+          "projectName": "Synthetic task API",
+          "__v": 0,
+          "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
+          "createdAt": "2026-12-13T14:11:10.448Z",
+          "rubricId": "6b1ea77e1fc3965e5dd0429e",
+          "status": "reviewed",
+          "summary": "A task endpoint validates a required title. No execution evidence supplied.",
+          "updatedAt": "2026-12-13T14:11:26.069Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea78f02752746af34f445",
+          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "draftFeedback": "Synthetic response for browser verification",
+          "status": "draft",
+          "createdAt": "2026-12-13T14:11:27.260Z",
+          "updatedAt": "2026-12-13T14:11:27.260Z",
+          "__v": 0
+        },
+        {
+          "_id": "6b1ea78d02752746af34f444",
+          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "draftFeedback": "Synthetic response for browser verification",
+          "status": "approved",
+          "createdAt": "2026-12-13T14:11:25.849Z",
+          "updatedAt": "2026-12-13T14:11:26.064Z",
+          "__v": 0,
+          "finalFeedback": "Instructor-approved browser feedback"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/goals",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd04297",
+          "title": "React foundations (synthetic)",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:11:10.319Z",
+          "deadline": "2026-12-17T14:11:10.316Z",
+          "hoursPerDay": 1.5,
+          "proficiency": "Beginner",
+          "topics": [
+            "Hooks",
+            "Routing",
+            "Redux"
+          ],
+          "updatedAt": "2026-12-13T14:11:10.319Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea78b02752746af34f440",
+          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "generatedPlan": "Learner-approved synthetic plan",
+          "source": "ai",
+          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
+          "createdAt": "2026-12-13T14:11:23.138Z",
+          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "__v": 0
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/rubrics",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd0429e",
+          "title": "Synthetic Express assignment",
+          "__v": 0,
+          "assignmentInstructions": "Build a validated Express endpoint with controlled failures.",
+          "createdAt": "2026-12-13T14:11:10.435Z",
+          "criteria": [
+            {
+              "name": "Functionality",
+              "description": "Assess supplied evidence of functionality. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f434"
+            },
+            {
+              "name": "Validation",
+              "description": "Assess supplied evidence of validation. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f435"
+            },
+            {
+              "name": "Error handling",
+              "description": "Assess supplied evidence of error handling. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f436"
+            },
+            {
+              "name": "Code organization",
+              "description": "Assess supplied evidence of code organization. Flag missing evidence.",
+              "_id": "6b1ea77e02752746af34f437"
+            }
+          ],
+          "updatedAt": "2026-12-13T14:11:10.435Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea77e1fc3965e5dd042a0",
+          "projectName": "Synthetic task API",
+          "__v": 0,
+          "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
+          "createdAt": "2026-12-13T14:11:10.448Z",
+          "rubricId": "6b1ea77e1fc3965e5dd0429e",
+          "status": "reviewed",
+          "summary": "A task endpoint validates a required title. No execution evidence supplied.",
+          "updatedAt": "2026-12-13T14:11:26.069Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1ea78f02752746af34f445",
+          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "draftFeedback": "Synthetic response for browser verification",
+          "status": "draft",
+          "createdAt": "2026-12-13T14:11:27.260Z",
+          "updatedAt": "2026-12-13T14:11:27.260Z",
+          "__v": 0
+        },
+        {
+          "_id": "6b1ea78d02752746af34f444",
+          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "draftFeedback": "Synthetic response for browser verification",
+          "status": "approved",
+          "createdAt": "2026-12-13T14:11:25.849Z",
+          "updatedAt": "2026-12-13T14:11:26.064Z",
+          "__v": 0,
+          "finalFeedback": "Instructor-approved browser feedback"
+        }
+      ]
+    }
+  ]
+}

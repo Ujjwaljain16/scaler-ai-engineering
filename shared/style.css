@@ -1,0 +1,145 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e7ecf6;
+  background: #101623;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 32px;
+}
+header {
+  margin-bottom: 28px;
+}
+h1 {
+  font-size: 2.2rem;
+  margin: 10px 0;
+}
+h2 {
+  font-size: 1.3rem;
+}
+p,
+small {
+  color: #aebbd1;
+  line-height: 1.6;
+}
+nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  border-radius: 8px;
+  border: 1px solid #3a4c67;
+  padding: 10px 14px;
+}
+button {
+  background: #23354e;
+  color: #fff;
+  cursor: pointer;
+}
+button:hover {
+  background: #354f73;
+}
+button.active,
+button[type='submit'] {
+  background: #236e63;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+input,
+select,
+textarea {
+  background: #111d2e;
+  color: #fff;
+  width: 100%;
+}
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+label {
+  display: grid;
+  gap: 7px;
+  margin: 12px 0;
+  color: #c2cfe1;
+}
+section,
+article {
+  background: #182335;
+  border: 1px solid #2c3b53;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 16px 0;
+}
+form {
+  margin: 12px 0;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  line-height: 1.65;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+[role='alert'] {
+  padding: 14px;
+  background: #512d38;
+  color: #ffd9dd;
+  border-radius: 8px;
+}
+[role='status'] {
+  color: #89d1c0;
+}
+.message {
+  padding: 14px 18px;
+  border-left: 3px solid #6388bd;
+  background: #111d2e;
+  margin: 12px 0;
+}
+.message.assistant {
+  border-color: #69b8a5;
+}
+.badge {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #83cbbb;
+}
+@media (max-width: 650px) {
+  main {
+    padding: 18px;
+  }
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}

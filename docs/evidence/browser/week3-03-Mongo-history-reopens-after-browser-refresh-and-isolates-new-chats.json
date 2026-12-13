@@ -1,0 +1,77 @@
+{
+  "scenario": "week3/03: Mongo history reopens after browser refresh and isolates new chats",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "mongo"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "eca26055-0edf-468c-8049-031fcd99763b",
+        "prompt": "Persistent synthetic browser chat"
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "eca26055-0edf-468c-8049-031fcd99763b",
+        "response": "Synthetic response for browser verification"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "mongo"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "id": "eca26055-0edf-468c-8049-031fcd99763b",
+          "title": "Persistent synthetic browser chat",
+          "updatedAt": "2026-12-13T14:11:14.352Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations/eca26055-0edf-468c-8049-031fcd99763b/messages",
+      "request": null,
+      "status": 200,
+      "response": {
+        "conversationId": "eca26055-0edf-468c-8049-031fcd99763b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Persistent synthetic browser chat"
+          },
+          {
+            "role": "assistant",
+            "content": "Synthetic response for browser verification"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scenario": "week3/02: 502 displays error without fabricating messages; empty input blocked",
+  "status": "passed",
+  "adapter": "controlled model double; real Express and MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "1b60b71b-eb63-457d-9f5a-07b0c96c6ca0",
+        "prompt": "__fail__"
+      },
+      "status": 502,
+      "response": {
+        "error": "Model request failed or returned invalid text"
+      }
+    }
+  ]
+}

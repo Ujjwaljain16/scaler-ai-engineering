@@ -1,0 +1,132 @@
+{
+  "conversations": [
+    {
+      "_id": "persistent-A",
+      "__v": 0,
+      "createdAt": "2026-12-13T14:08:47.526Z",
+      "title": "My synthetic preferred language is JavaScript.",
+      "updatedAt": "2026-12-13T14:08:53.370Z"
+    },
+    {
+      "_id": "persistent-B",
+      "__v": 0,
+      "createdAt": "2026-12-13T14:08:49.737Z",
+      "title": "My synthetic preferred language is Python.",
+      "updatedAt": "2026-12-13T14:08:49.737Z"
+    }
+  ],
+  "messages": [
+    {
+      "_id": "6b1ea6efbf3b4d339c7b8e08",
+      "conversationId": "persistent-A",
+      "role": "user",
+      "content": "My synthetic preferred language is JavaScript.",
+      "createdAt": "2026-12-13T14:08:47.537Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:47.547Z"
+    },
+    {
+      "_id": "6b1ea6efbf3b4d339c7b8e09",
+      "conversationId": "persistent-A",
+      "role": "assistant",
+      "content": "Got it! I have set your preferred language to JavaScript. \n\nWhenever we work on coding examples or solve problems together, I'll make sure to use JavaScript. \n\nWhat would you like to learn or work on today?",
+      "createdAt": "2026-12-13T14:08:47.537Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:47.548Z"
+    },
+    {
+      "_id": "6b1ea6f0bf3b4d339c7b8e0a",
+      "conversationId": "persistent-A",
+      "role": "user",
+      "content": "Give a tiny example in my preferred language.",
+      "createdAt": "2026-12-13T14:08:48.545Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:48.547Z"
+    },
+    {
+      "_id": "6b1ea6f0bf3b4d339c7b8e0b",
+      "conversationId": "persistent-A",
+      "role": "assistant",
+      "content": "Here is a tiny JavaScript example that greets you by name:\n\n```javascript\nconst name = \"Learner\";\nconsole.log(`Hello, ${name}! Welcome to coding.`);\n```\n\nWhen you run this, it prints **\"Hello, Learner! Welcome to coding.\"** to the console. \n\nWould you like to try modifying this, or is there a specific JavaScript concept you'd like to explore next?",
+      "createdAt": "2026-12-13T14:08:48.545Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:48.547Z"
+    },
+    {
+      "_id": "6b1ea6f5ca38d9910a290e85",
+      "conversationId": "persistent-A",
+      "role": "user",
+      "content": "Which language did I tell you I prefer?",
+      "createdAt": "2026-12-13T14:08:53.380Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:53.400Z"
+    },
+    {
+      "_id": "6b1ea6f5ca38d9910a290e86",
+      "conversationId": "persistent-A",
+      "role": "assistant",
+      "content": "You told me your preferred language is JavaScript!",
+      "createdAt": "2026-12-13T14:08:53.380Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:53.403Z"
+    },
+    {
+      "_id": "6b1ea6f1bf3b4d339c7b8e0c",
+      "conversationId": "persistent-B",
+      "role": "user",
+      "content": "My synthetic preferred language is Python.",
+      "createdAt": "2026-12-13T14:08:49.741Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:49.742Z"
+    },
+    {
+      "_id": "6b1ea6f1bf3b4d339c7b8e0d",
+      "conversationId": "persistent-B",
+      "role": "assistant",
+      "content": "Got it! Python is a fantastic language to work with—it's readable, powerful, and very beginner-friendly (while still being used by top tech companies). \n\nWhenever we look at code or work through examples, I'll make sure to use Python. \n\nWhat would you like to work on today? We can start from absolute basics, tackle a specific problem you have, or write a fun little script together!",
+      "createdAt": "2026-12-13T14:08:49.741Z",
+      "__v": 0,
+      "updatedAt": "2026-12-13T14:08:49.742Z"
+    }
+  ],
+  "studyPlan": {
+    "_id": "6b1ea6c3d3c6018c7e8b82e5",
+    "goalId": "6b1ea6bf05ac10d5e1d056c6",
+    "generatedPlan": "Day 1: Introduction to React Hooks\n- Hours allocated: 1.5\n- Topics: Understand the concept of React Hooks, explore useState for managing component state, and learn useEffect for handling side effects and component lifecycles.\n- Practice: Build a simple counter application with local state persistence.\n- Revision: Review state immutability and basic functional component rendering.\n\nDay 2: Advanced Hooks & Custom Hooks\n- Hours allocated: 1.5\n- Topics: Dive into useContext for prop-drilling avoidance, useMemo, and useCallback for performance optimization. Introduction to creating custom hooks.\n- Practice: Implement a custom hook for fetching data from an API and use it in a small component tree.\n- Revision: Practice tracing component re-renders and dependency arrays in useEffect.\n\nDay 3: Routing with React Router\n- Hours allocated: 1.5\n- Topics: Introduction to Single Page Application routing, setting up React Router, configuring routes, and handling navigation using Link and NavLink.\n- Practice: Create a multi-page application layout with Home, About, and Dashboard views, including nested routes.\n- Revision: Review URL parameter handling and programmatic navigation using hooks like useNavigate.\n\nDay 4: State Management with Redux Toolkit\n- Hours allocated: 1.5\n- Topics: Understand the core principles of Redux, setting up a Redux store using Redux Toolkit, creating slices, and writing reducers and actions.\n- Practice: Connect a shopping cart feature to a Redux store to manage item additions and removals globally.\n- Revision: Compare local state (useState/useContext) with global state management workflows.\n\nDay 5: Integration, Practice & Revision\n- Hours allocated: 1.5\n- Topics: Combine Hooks, React Router, and Redux into a cohesive mini-project. Handle asynchronous actions using createAsyncThunk.\n- Practice: Build a complete product catalog app with route-based filtering and global state tracking.\n- Revision: Comprehensive review of Redux action lifecycles, routing guards, and hook cleanup functions.\nLearner-approved editable draft.",
+    "source": "ai",
+    "confirmationKey": "e5ec09be651e1a69a6095a20f33953aa276ec08d46c1e2d020201fb01dcb591d",
+    "createdAt": "2026-12-13T14:08:03.801Z",
+    "updatedAt": "2026-12-13T14:08:03.801Z",
+    "__v": 0
+  },
+  "practiceSet": {
+    "_id": "6b1ea6c6d3c6018c7e8b82e9",
+    "profileId": "6b1ea6bf05ac10d5e1d056c9",
+    "questionsText": "1. What is the difference between `let`, `const`, and `var` in JavaScript regarding scope and hoisting? Please explain the mental model behind how JavaScript processes variable declarations and provide an example of where using `var` can lead to unexpected behavior.\n\n2. Explain what closures are in JavaScript. Why are they useful, how do they work conceptually, and what are the tradeoffs regarding memory management when using them?\n\n3. How does React manage component rendering under the hood using the Virtual DOM? Explain why React doesn't directly update the real DOM on every state change and discuss the tradeoffs of this approach.\n\n4. What is the purpose of React's `useEffect` hook, and how does the dependency array affect when code executes? Provide an example of a common mistake beginners make with `useEffect` and explain why it happens.\n\n5. What is the role of the browser's Event Loop in JavaScript? Explain how asynchronous operations like `setTimeout` or fetch requests are handled alongside synchronous code, and give an illustrative example of the order of execution.",
+    "rubric": "conceptual",
+    "createdAt": "2026-12-13T14:08:06.628Z",
+    "updatedAt": "2026-12-13T14:08:06.628Z",
+    "__v": 0
+  },
+  "answerReview": {
+    "_id": "6b1ea6cbd3c6018c7e8b82ec",
+    "profileId": "6b1ea6bf05ac10d5e1d056c9",
+    "question": "What is a JavaScript closure?",
+    "answer": "A closure retains access to its lexical environment after the outer function returns.",
+    "feedback": "Evaluation:\n\nYour answer is accurate, concise, and correctly identifies the core definition of a closure (retaining access to its lexical environment after the outer function has finished executing). \n\nMissing concepts:\n- **Mental model / Why it works:** You didn't explain *how* or *why* this happens (the function bundles its state/scope chain with it).\n- **Practical example:** Providing a brief snippet or use case (like data privacy or function factories) would make the explanation much stronger.\n\nConcrete improvement:\nAdd a brief, concrete example—such as a counter function or a private variable factory—to demonstrate *how* the inner function maintains access to the outer variables in practice.",
+    "rubric": "conceptual",
+    "createdAt": "2026-12-13T14:08:11.121Z",
+    "updatedAt": "2026-12-13T14:08:11.121Z",
+    "__v": 0
+  },
+  "approvedReview": {
+    "_id": "6b1ea6d3d3c6018c7e8b82f1",
+    "submissionId": "6b1ea6bf05ac10d5e1d056cf",
+    "draftFeedback": "Here is the draft feedback for instructor review, based strictly on the saved rubric criteria, assignment instructions, and the provided submission evidence.\n\n***\n\n### Instructor Feedback Draft\n\n#### Functionality\n* **Observations:** The supplied code excerpt (`app.post(\"/tasks\", ...)`) shows a handler for creating a task. However, the submission summary explicitly notes that no execution evidence was supplied. \n* **Missing Evidence:** There is no execution output, test run, or demonstration confirming that the endpoint runs successfully in a live server environment.\n* **Distinction (Missing Implementation vs. Missing Evidence):** The route handling logic is partially present in the excerpt, but evidence of complete functionality and execution is missing.\n* **Suggested Improvements:** Provide test execution logs, screenshots, or automated tests demonstrating that the endpoint successfully receives requests and returns the expected responses.\n\n#### Validation\n* **Observations:** The code excerpt includes a basic check (`if (!req.body.title?.trim()) return res.status(400)...`) which validates that the `title` field is present and not solely whitespace. \n* **Missing Evidence:** Beyond this single inline check, there is no evidence of broader request validation schemas or validation coverage for other potential fields.\n* **Suggested Improvements:** Clarify whether additional validation rules are needed per the assignment instructions, and ensure all input fields are thoroughly validated.\n\n#### Error handling\n* **Observations:** The excerpt returns a `400 Bad Request` status code with a JSON error message when the title is missing. \n* **Missing Evidence:** The assignment instructions require \"controlled failures,\" but the provided excerpt does not show how other errors (such as server-side exceptions, database failures, or malformed JSON payloads) are caught and handled.\n* **Suggested Improvements:** Implement and document centralized error handling or try-catch blocks to manage unexpected failures gracefully.\n\n#### Code organization\n* **Observations:** The provided excerpt shows inline route handling logic directly within an `app.post` callback.\n* **Missing Evidence:** Because only a single code snippet was provided, there is insufficient evidence to evaluate the broader structure of the project (such as separation of routes, controllers, and middleware). \n* **Distinction (Missing Implementation vs. Missing Evidence):** This is a lack of evidence rather than proof of poor organization; a short excerpt cannot establish what the rest of the project contains.\n* **Suggested Improvements:** Share the complete project file structure to demonstrate modular code organization.",
+    "status": "approved",
+    "createdAt": "2026-12-13T14:08:19.012Z",
+    "updatedAt": "2026-12-13T14:08:22.431Z",
+    "__v": 0,
+    "finalFeedback": "Instructor-approved: supplied code checks a blank title; add type validation and request/response tests. Execution has not been verified."
+  }
+}

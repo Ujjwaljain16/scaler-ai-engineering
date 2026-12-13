@@ -1,0 +1,6 @@
+node_modules/
+**/dist/
+.cache/
+week-1/
+docs/assignment-briefs/
+docs/evidence/
