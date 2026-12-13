@@ -1,0 +1,505 @@
+{
+  "capturedAt": "2026-12-13T14:24:12.100Z",
+  "provider": "real Gemini via LangChain",
+  "model": "gemini-2.5-flash",
+  "data": "synthetic; ephemeral real MongoDB",
+  "exchanges": [
+    {
+      "method": "GET",
+      "path": "/api/goals",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827410",
+          "title": "React foundations (synthetic)",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:23:57.026Z",
+          "deadline": "2026-12-17T14:23:57.024Z",
+          "hoursPerDay": 1.5,
+          "proficiency": "Beginner",
+          "topics": [
+            "Hooks",
+            "Routing",
+            "Redux"
+          ],
+          "updatedAt": "2026-12-13T14:23:57.026Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans/preview",
+      "request": {
+        "goalId": "6b1eaa7d4602d64c17827410"
+      },
+      "status": 200,
+      "response": {
+        "goalId": "6b1eaa7d4602d64c17827410",
+        "days": 5,
+        "availableHours": 7.5,
+        "generatedPlan": "Day 1: Hooks - Part 1\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Hooks, useState, and useEffect.\n- Practice: Build a simple counter and a data-fetching component.\n- Revision: Review state management basics.\n\nDay 2: Hooks - Part 2 & Practice\n- Time allocation: 1.5 hours\n- Focus: Advanced hooks (useContext, useMemo, useRef) and custom hooks.\n- Practice: Implement a theme toggle using useContext and a custom local storage hook.\n- Revision: Compare lifecycle methods vs useEffect.\n\nDay 3: Routing\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Router, setting up routes, navigation, and route parameters.\n- Practice: Create a multi-page layout with dynamic routing and a 404 page.\n- Revision: Review URL parameters and programmatic navigation.\n\nDay 4: Redux\n- Time allocation: 1.5 hours\n- Focus: Introduction to Redux Toolkit, store configuration, slices, and actions/reducers.\n- Practice: Set up a Redux store and connect it to a React component to manage global state.\n- Revision: Understand the unidirectional data flow in Redux.\n\nDay 5: Redux Integration & Comprehensive Revision\n- Time allocation: 1.5 hours\n- Focus: Combining Hooks, Routing, and Redux in a mini-application.\n- Practice: Build a small dashboard utilizing React Router for navigation, Hooks for local state, and Redux for global auth/data state.\n- Revision: Final review of all topics, debugging common errors, and best practices.",
+        "goalVersion": "2026-12-13T14:23:57.026Z",
+        "previewId": "771f75a3-bdb1-4809-8e2a-2ebe0aba147a"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/plans/confirm",
+      "request": {
+        "goalId": "6b1eaa7d4602d64c17827410",
+        "goalVersion": "2026-12-13T14:23:57.026Z",
+        "previewId": "771f75a3-bdb1-4809-8e2a-2ebe0aba147a",
+        "generatedPlan": "Day 1: Hooks - Part 1\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Hooks, useState, and useEffect.\n- Practice: Build a simple counter and a data-fetching component.\n- Revision: Review state management basics.\n\nDay 2: Hooks - Part 2 & Practice\n- Time allocation: 1.5 hours\n- Focus: Advanced hooks (useContext, useMemo, useRef) and custom hooks.\n- Practice: Implement a theme toggle using useContext and a custom local storage hook.\n- Revision: Compare lifecycle methods vs useEffect.\n\nDay 3: Routing\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Router, setting up routes, navigation, and route parameters.\n- Practice: Create a multi-page layout with dynamic routing and a 404 page.\n- Revision: Review URL parameters and programmatic navigation.\n\nDay 4: Redux\n- Time allocation: 1.5 hours\n- Focus: Introduction to Redux Toolkit, store configuration, slices, and actions/reducers.\n- Practice: Set up a Redux store and connect it to a React component to manage global state.\n- Revision: Understand the unidirectional data flow in Redux.\n\nDay 5: Redux Integration & Comprehensive Revision\n- Time allocation: 1.5 hours\n- Focus: Combining Hooks, Routing, and Redux in a mini-application.\n- Practice: Build a small dashboard utilizing React Router for navigation, Hooks for local state, and Redux for global auth/data state.\n- Revision: Final review of all topics, debugging common errors, and best practices."
+      },
+      "status": 201,
+      "response": {
+        "goalId": "6b1eaa7d4602d64c17827410",
+        "generatedPlan": "Day 1: Hooks - Part 1\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Hooks, useState, and useEffect.\n- Practice: Build a simple counter and a data-fetching component.\n- Revision: Review state management basics.\n\nDay 2: Hooks - Part 2 & Practice\n- Time allocation: 1.5 hours\n- Focus: Advanced hooks (useContext, useMemo, useRef) and custom hooks.\n- Practice: Implement a theme toggle using useContext and a custom local storage hook.\n- Revision: Compare lifecycle methods vs useEffect.\n\nDay 3: Routing\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Router, setting up routes, navigation, and route parameters.\n- Practice: Create a multi-page layout with dynamic routing and a 404 page.\n- Revision: Review URL parameters and programmatic navigation.\n\nDay 4: Redux\n- Time allocation: 1.5 hours\n- Focus: Introduction to Redux Toolkit, store configuration, slices, and actions/reducers.\n- Practice: Set up a Redux store and connect it to a React component to manage global state.\n- Revision: Understand the unidirectional data flow in Redux.\n\nDay 5: Redux Integration & Comprehensive Revision\n- Time allocation: 1.5 hours\n- Focus: Combining Hooks, Routing, and Redux in a mini-application.\n- Practice: Build a small dashboard utilizing React Router for navigation, Hooks for local state, and Redux for global auth/data state.\n- Revision: Final review of all topics, debugging common errors, and best practices.",
+        "source": "ai",
+        "confirmationKey": "79295e47f15e00de1b1b33f3350cda522eca41f26663eebe2dedb4bb383685df",
+        "_id": "6b1eaa7f6e9699c50afa2c5a",
+        "createdAt": "2026-12-13T14:23:59.892Z",
+        "updatedAt": "2026-12-13T14:23:59.892Z",
+        "__v": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/goals",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827410",
+          "title": "React foundations (synthetic)",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:23:57.026Z",
+          "deadline": "2026-12-17T14:23:57.024Z",
+          "hoursPerDay": 1.5,
+          "proficiency": "Beginner",
+          "topics": [
+            "Hooks",
+            "Routing",
+            "Redux"
+          ],
+          "updatedAt": "2026-12-13T14:23:57.026Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/plans",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7f6e9699c50afa2c5a",
+          "goalId": "6b1eaa7d4602d64c17827410",
+          "generatedPlan": "Day 1: Hooks - Part 1\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Hooks, useState, and useEffect.\n- Practice: Build a simple counter and a data-fetching component.\n- Revision: Review state management basics.\n\nDay 2: Hooks - Part 2 & Practice\n- Time allocation: 1.5 hours\n- Focus: Advanced hooks (useContext, useMemo, useRef) and custom hooks.\n- Practice: Implement a theme toggle using useContext and a custom local storage hook.\n- Revision: Compare lifecycle methods vs useEffect.\n\nDay 3: Routing\n- Time allocation: 1.5 hours\n- Focus: Introduction to React Router, setting up routes, navigation, and route parameters.\n- Practice: Create a multi-page layout with dynamic routing and a 404 page.\n- Revision: Review URL parameters and programmatic navigation.\n\nDay 4: Redux\n- Time allocation: 1.5 hours\n- Focus: Introduction to Redux Toolkit, store configuration, slices, and actions/reducers.\n- Practice: Set up a Redux store and connect it to a React component to manage global state.\n- Revision: Understand the unidirectional data flow in Redux.\n\nDay 5: Redux Integration & Comprehensive Revision\n- Time allocation: 1.5 hours\n- Focus: Combining Hooks, Routing, and Redux in a mini-application.\n- Practice: Build a small dashboard utilizing React Router for navigation, Hooks for local state, and Redux for global auth/data state.\n- Revision: Final review of all topics, debugging common errors, and best practices.",
+          "source": "ai",
+          "confirmationKey": "79295e47f15e00de1b1b33f3350cda522eca41f26663eebe2dedb4bb383685df",
+          "createdAt": "2026-12-13T14:23:59.892Z",
+          "updatedAt": "2026-12-13T14:23:59.892Z",
+          "__v": 0
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/profiles",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827413",
+          "experienceLevel": "Beginner",
+          "role": "Frontend Developer",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:23:57.032Z",
+          "topics": [
+            "JavaScript",
+            "React",
+            "browser APIs"
+          ],
+          "updatedAt": "2026-12-13T14:23:57.032Z"
+        },
+        {
+          "_id": "6b1eaa7d4602d64c17827415",
+          "experienceLevel": "Advanced",
+          "role": "Frontend Developer",
+          "__v": 0,
+          "createdAt": "2026-12-13T14:23:57.035Z",
+          "topics": [
+            "JavaScript",
+            "React",
+            "browser APIs"
+          ],
+          "updatedAt": "2026-12-13T14:23:57.035Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/profiles/6b1eaa7d4602d64c17827415/reviews",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/practice/generate",
+      "request": {
+        "profileId": "6b1eaa7d4602d64c17827415",
+        "questionCount": 2,
+        "rubric": "coding"
+      },
+      "status": 201,
+      "response": {
+        "profileId": "6b1eaa7d4602d64c17827415",
+        "questionsText": "1. Implement a custom React hook `useVirtualizer` that efficiently renders a large list of items by only rendering the visible items plus a small buffer. Your implementation should handle dynamic or estimated row heights, support smooth scrolling, and properly clean up any event listeners or observers. Discuss how you would handle edge cases such as rapid scrolling and variable content heights, and analyze the time and space complexity of your solution.\n\n2. Design and implement a robust client-side caching layer in JavaScript for asynchronous API requests, utilizing advanced browser storage APIs (such as IndexedDB or Cache API). Your implementation should support TTL (Time-To-Live) expiration, request deduplication (preventing duplicate simultaneous fetches for the same resource), and a configurable eviction policy (e.g., LRU). Provide the complete implementation along with a comprehensive testing strategy covering concurrency and storage quota limits.",
+        "rubric": "coding",
+        "_id": "6b1eaa816e9699c50afa2c5b",
+        "createdAt": "2026-12-13T14:24:01.394Z",
+        "updatedAt": "2026-12-13T14:24:01.394Z",
+        "__v": 0
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/practice/review",
+      "request": {
+        "profileId": "6b1eaa7d4602d64c17827415",
+        "rubric": "coding",
+        "question": "Implement a counter factory and discuss its complexity.",
+        "answer": "function counter(){let n=0;return ()=>++n;} Each call takes O(1) time; state is O(1) per instance. Test two independent counters and repeated calls."
+      },
+      "status": 201,
+      "response": {
+        "profileId": "6b1eaa7d4602d64c17827415",
+        "question": "Implement a counter factory and discuss its complexity.",
+        "answer": "function counter(){let n=0;return ()=>++n;} Each call takes O(1) time; state is O(1) per instance. Test two independent counters and repeated calls.",
+        "feedback": "**Correctness:** \nThe implementation correctly creates a counter factory using a closure to encapsulate\n state (`n`), and the returned function correctly increments and returns the value using the pre-increment operator (`++n`). \n\n**Missing Concepts & Reasoning:** \nThe candidate correctly identified the time and space complexity as $O(1)$ and mentioned testing independent counters, which shows a good understanding of closures and scope. However, the answer is extremely brief. It does not discuss potential edge cases (e.g., integer overflow in JavaScript for extremely large numbers, or thread safety/concurrency, though less applicable to standard JS). Additionally, the testing strategy is only mentioned in passing (\"Test two independent counters\") rather than detailed concretely.\n\n**Concrete Improvement:** \nExpand on your testing strategy and edge cases. For instance, explicitly mention verifying that multiple instances maintain separate, isolated states (e.g., `const c1 = counter(); const c2 = counter(); c1();` does not affect `c2`), and consider boundary behaviors such as what happens if the counter is called repeatedly up to `Number.MAX_SAFE_INTEGER`.",
+        "rubric": "coding",
+        "_id": "6b1eaa836e9699c50afa2c5c",
+        "createdAt": "2026-12-13T14:24:03.510Z",
+        "updatedAt": "2026-12-13T14:24:03.510Z",
+        "__v": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/profiles/6b1eaa7d4602d64c17827415/reviews",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa836e9699c50afa2c5c",
+          "profileId": "6b1eaa7d4602d64c17827415",
+          "question": "Implement a counter factory and discuss its complexity.",
+          "answer": "function counter(){let n=0;return ()=>++n;} Each call takes O(1) time; state is O(1) per instance. Test two independent counters and repeated calls.",
+          "feedback": "**Correctness:** \nThe implementation correctly creates a counter factory using a closure to encapsulate\n state (`n`), and the returned function correctly increments and returns the value using the pre-increment operator (`++n`). \n\n**Missing Concepts & Reasoning:** \nThe candidate correctly identified the time and space complexity as $O(1)$ and mentioned testing independent counters, which shows a good understanding of closures and scope. However, the answer is extremely brief. It does not discuss potential edge cases (e.g., integer overflow in JavaScript for extremely large numbers, or thread safety/concurrency, though less applicable to standard JS). Additionally, the testing strategy is only mentioned in passing (\"Test two independent counters\") rather than detailed concretely.\n\n**Concrete Improvement:** \nExpand on your testing strategy and edge cases. For instance, explicitly mention verifying that multiple instances maintain separate, isolated states (e.g., `const c1 = counter(); const c2 = counter(); c1();` does not affect `c2`), and consider boundary behaviors such as what happens if the counter is called repeatedly up to `Number.MAX_SAFE_INTEGER`.",
+          "rubric": "coding",
+          "createdAt": "2026-12-13T14:24:03.510Z",
+          "updatedAt": "2026-12-13T14:24:03.510Z",
+          "__v": 0
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/rubrics",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827417",
+          "title": "Synthetic Express assignment",
+          "__v": 0,
+          "assignmentInstructions": "Build a validated Express endpoint with controlled failures.",
+          "createdAt": "2026-12-13T14:23:57.037Z",
+          "criteria": [
+            {
+              "name": "Functionality",
+              "description": "Assess supplied evidence of functionality. Flag missing evidence.",
+              "_id": "6b1eaa7d6e9699c50afa2c52"
+            },
+            {
+              "name": "Validation",
+              "description": "Assess supplied evidence of validation. Flag missing evidence.",
+              "_id": "6b1eaa7d6e9699c50afa2c53"
+            },
+            {
+              "name": "Error handling",
+              "description": "Assess supplied evidence of error handling. Flag missing evidence.",
+              "_id": "6b1eaa7d6e9699c50afa2c54"
+            },
+            {
+              "name": "Code organization",
+              "description": "Assess supplied evidence of code organization. Flag missing evidence.",
+              "_id": "6b1eaa7d6e9699c50afa2c55"
+            }
+          ],
+          "updatedAt": "2026-12-13T14:23:57.037Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827419",
+          "projectName": "Synthetic task API",
+          "__v": 0,
+          "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
+          "createdAt": "2026-12-13T14:23:57.045Z",
+          "rubricId": "6b1eaa7d4602d64c17827417",
+          "status": "pending",
+          "summary": "A task endpoint validates a required title. No execution evidence supplied.",
+          "updatedAt": "2026-12-13T14:23:57.045Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions/6b1eaa7d4602d64c17827419/reviews",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/submissions/6b1eaa7d4602d64c17827419/reviews",
+      "request": {},
+      "status": 201,
+      "response": {
+        "submissionId": "6b1eaa7d4602d64c17827419",
+        "draftFeedback": "**Instructor Draft Feedback**\n\nProject Name: Synthetic task API  \nRubric: Synthetic Express assignment  \n\n---\n\n### Criterion-by-Criterion Observations\n\n* **Functionality**\n  * *Observations:* The supplied code excerpt shows a POST route at `/tasks` that checks for a title and returns a 201 status with the created title on success. However, no execution or test evidence has been supplied to confirm that the endpoint runs successfully.\n  * *Missing Evidence:* Execution output, test results, or demonstration of the running server handling requests.\n\n* **Validation**\n  * *Observations:* The excerpt includes a basic check (`if (!req.body.title?.trim())`) returning a 400 status if the title is missing or empty. \n  * *Missing Evidence:* Evidence of broader validation logic beyond the single `title` check, or validation tests verifying edge cases.\n\n* **Error handling**\n  * *Observations:* The excerpt returns a 400 error response for missing input. Beyond this conditional check, there is no evidence of generalized error handling (such as handling malformed JSON, downstream failures, or controlled system failures as requested in the assignment instructions).\n  * *Missing Evidence:* Evidence of error-handling middleware or catch blocks for controlled failures.\n\n* **Code organization**\n  * *Observations:* Only a single inline route handler excerpt (`app.post(\"/tasks\", ...)`) was provided. Because the submission is limited to this short snippet, it cannot be established how the full application is structured, separated, or modularized.\n  * *Missing Evidence:* Complete repository structure, file layout, or separation of routes, validation, and controllers.\n\n---\n\n### Actionable Improvements\n\n1. **Provide Verification Evidence:** Include test logs, execution runs, or request/response examples to demonstrate that the endpoint functions correctly when called.\n2. **Expand Error Handling:** Implement broader error-handling patterns to manage unexpected failures or malformed requests in a controlled manner, aligning with the assignment instructions.\n3. **Show Full Project Structure:** Ensure the complete application context or additional code files are provided so that code organization can be fully evaluated, rather than relying solely on a single route snippet.",
+        "status": "draft",
+        "_id": "6b1eaa856e9699c50afa2c5d",
+        "createdAt": "2026-12-13T14:24:05.911Z",
+        "updatedAt": "2026-12-13T14:24:05.911Z",
+        "__v": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827419",
+          "projectName": "Synthetic task API",
+          "__v": 0,
+          "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
+          "createdAt": "2026-12-13T14:23:57.045Z",
+          "rubricId": "6b1eaa7d4602d64c17827417",
+          "status": "pending",
+          "summary": "A task endpoint validates a required title. No execution evidence supplied.",
+          "updatedAt": "2026-12-13T14:23:57.045Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions/6b1eaa7d4602d64c17827419/reviews",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa856e9699c50afa2c5d",
+          "submissionId": "6b1eaa7d4602d64c17827419",
+          "draftFeedback": "**Instructor Draft Feedback**\n\nProject Name: Synthetic task API  \nRubric: Synthetic Express assignment  \n\n---\n\n### Criterion-by-Criterion Observations\n\n* **Functionality**\n  * *Observations:* The supplied code excerpt shows a POST route at `/tasks` that checks for a title and returns a 201 status with the created title on success. However, no execution or test evidence has been supplied to confirm that the endpoint runs successfully.\n  * *Missing Evidence:* Execution output, test results, or demonstration of the running server handling requests.\n\n* **Validation**\n  * *Observations:* The excerpt includes a basic check (`if (!req.body.title?.trim())`) returning a 400 status if the title is missing or empty. \n  * *Missing Evidence:* Evidence of broader validation logic beyond the single `title` check, or validation tests verifying edge cases.\n\n* **Error handling**\n  * *Observations:* The excerpt returns a 400 error response for missing input. Beyond this conditional check, there is no evidence of generalized error handling (such as handling malformed JSON, downstream failures, or controlled system failures as requested in the assignment instructions).\n  * *Missing Evidence:* Evidence of error-handling middleware or catch blocks for controlled failures.\n\n* **Code organization**\n  * *Observations:* Only a single inline route handler excerpt (`app.post(\"/tasks\", ...)`) was provided. Because the submission is limited to this short snippet, it cannot be established how the full application is structured, separated, or modularized.\n  * *Missing Evidence:* Complete repository structure, file layout, or separation of routes, validation, and controllers.\n\n---\n\n### Actionable Improvements\n\n1. **Provide Verification Evidence:** Include test logs, execution runs, or request/response examples to demonstrate that the endpoint functions correctly when called.\n2. **Expand Error Handling:** Implement broader error-handling patterns to manage unexpected failures or malformed requests in a controlled manner, aligning with the assignment instructions.\n3. **Show Full Project Structure:** Ensure the complete application context or additional code files are provided so that code organization can be fully evaluated, rather than relying solely on a single route snippet.",
+          "status": "draft",
+          "createdAt": "2026-12-13T14:24:05.911Z",
+          "updatedAt": "2026-12-13T14:24:05.911Z",
+          "__v": 0
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/reviews/6b1eaa856e9699c50afa2c5d/approve",
+      "request": {
+        "finalFeedback": "Instructor-approved: the supplied excerpt checks empty titles. Add type validation and request/response tests. No execution was verified."
+      },
+      "status": 200,
+      "response": {
+        "_id": "6b1eaa856e9699c50afa2c5d",
+        "submissionId": "6b1eaa7d4602d64c17827419",
+        "draftFeedback": "**Instructor Draft Feedback**\n\nProject Name: Synthetic task API  \nRubric: Synthetic Express assignment  \n\n---\n\n### Criterion-by-Criterion Observations\n\n* **Functionality**\n  * *Observations:* The supplied code excerpt shows a POST route at `/tasks` that checks for a title and returns a 201 status with the created title on success. However, no execution or test evidence has been supplied to confirm that the endpoint runs successfully.\n  * *Missing Evidence:* Execution output, test results, or demonstration of the running server handling requests.\n\n* **Validation**\n  * *Observations:* The excerpt includes a basic check (`if (!req.body.title?.trim())`) returning a 400 status if the title is missing or empty. \n  * *Missing Evidence:* Evidence of broader validation logic beyond the single `title` check, or validation tests verifying edge cases.\n\n* **Error handling**\n  * *Observations:* The excerpt returns a 400 error response for missing input. Beyond this conditional check, there is no evidence of generalized error handling (such as handling malformed JSON, downstream failures, or controlled system failures as requested in the assignment instructions).\n  * *Missing Evidence:* Evidence of error-handling middleware or catch blocks for controlled failures.\n\n* **Code organization**\n  * *Observations:* Only a single inline route handler excerpt (`app.post(\"/tasks\", ...)`) was provided. Because the submission is limited to this short snippet, it cannot be established how the full application is structured, separated, or modularized.\n  * *Missing Evidence:* Complete repository structure, file layout, or separation of routes, validation, and controllers.\n\n---\n\n### Actionable Improvements\n\n1. **Provide Verification Evidence:** Include test logs, execution runs, or request/response examples to demonstrate that the endpoint functions correctly when called.\n2. **Expand Error Handling:** Implement broader error-handling patterns to manage unexpected failures or malformed requests in a controlled manner, aligning with the assignment instructions.\n3. **Show Full Project Structure:** Ensure the complete application context or additional code files are provided so that code organization can be fully evaluated, rather than relying solely on a single route snippet.",
+        "status": "approved",
+        "createdAt": "2026-12-13T14:24:05.911Z",
+        "updatedAt": "2026-12-13T14:24:06.436Z",
+        "__v": 0,
+        "finalFeedback": "Instructor-approved: the supplied excerpt checks empty titles. Add type validation and request/response tests. No execution was verified."
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa7d4602d64c17827419",
+          "projectName": "Synthetic task API",
+          "__v": 0,
+          "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
+          "createdAt": "2026-12-13T14:23:57.045Z",
+          "rubricId": "6b1eaa7d4602d64c17827417",
+          "status": "reviewed",
+          "summary": "A task endpoint validates a required title. No execution evidence supplied.",
+          "updatedAt": "2026-12-13T14:24:06.441Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/submissions/6b1eaa7d4602d64c17827419/reviews",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "_id": "6b1eaa856e9699c50afa2c5d",
+          "submissionId": "6b1eaa7d4602d64c17827419",
+          "draftFeedback": "**Instructor Draft Feedback**\n\nProject Name: Synthetic task API  \nRubric: Synthetic Express assignment  \n\n---\n\n### Criterion-by-Criterion Observations\n\n* **Functionality**\n  * *Observations:* The supplied code excerpt shows a POST route at `/tasks` that checks for a title and returns a 201 status with the created title on success. However, no execution or test evidence has been supplied to confirm that the endpoint runs successfully.\n  * *Missing Evidence:* Execution output, test results, or demonstration of the running server handling requests.\n\n* **Validation**\n  * *Observations:* The excerpt includes a basic check (`if (!req.body.title?.trim())`) returning a 400 status if the title is missing or empty. \n  * *Missing Evidence:* Evidence of broader validation logic beyond the single `title` check, or validation tests verifying edge cases.\n\n* **Error handling**\n  * *Observations:* The excerpt returns a 400 error response for missing input. Beyond this conditional check, there is no evidence of generalized error handling (such as handling malformed JSON, downstream failures, or controlled system failures as requested in the assignment instructions).\n  * *Missing Evidence:* Evidence of error-handling middleware or catch blocks for controlled failures.\n\n* **Code organization**\n  * *Observations:* Only a single inline route handler excerpt (`app.post(\"/tasks\", ...)`) was provided. Because the submission is limited to this short snippet, it cannot be established how the full application is structured, separated, or modularized.\n  * *Missing Evidence:* Complete repository structure, file layout, or separation of routes, validation, and controllers.\n\n---\n\n### Actionable Improvements\n\n1. **Provide Verification Evidence:** Include test logs, execution runs, or request/response examples to demonstrate that the endpoint functions correctly when called.\n2. **Expand Error Handling:** Implement broader error-handling patterns to manage unexpected failures or malformed requests in a controlled manner, aligning with the assignment instructions.\n3. **Show Full Project Structure:** Ensure the complete application context or additional code files are provided so that code organization can be fully evaluated, rather than relying solely on a single route snippet.",
+          "status": "approved",
+          "createdAt": "2026-12-13T14:24:05.911Z",
+          "updatedAt": "2026-12-13T14:24:06.436Z",
+          "__v": 0,
+          "finalFeedback": "Instructor-approved: the supplied excerpt checks empty titles. Add type validation and request/response tests. No execution was verified."
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "map"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "117273d8-79af-49c5-b178-14e35a2b3a07",
+        "prompt": "My preferred language is JavaScript. Explain closures in three short sentences."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "117273d8-79af-49c5-b178-14e35a2b3a07",
+        "response": "A closure in JavaScript is a function that remembers and has access to variables in its outer scope, even after that outer function has finished executing. \n\nFor example:\n```javascript\nfunction createGreeter(name) {\n  return function() { console.log(\"Hello, \" + name); }\n}\nconst sayHello = createGreeter(\"Alice\");\nsayHello(); // Remembers \"Alice\"\n```\n\nThis is commonly used in JavaScript for data privacy and creating stateful functions."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "117273d8-79af-49c5-b178-14e35a2b3a07",
+        "prompt": "Which language do I prefer? Give one tiny example."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "117273d8-79af-49c5-b178-14e35a2b3a07",
+        "response": "You prefer JavaScript! \n\nHere is a tiny example:\n```javascript\nconst greet = name => `Hello, ${name}!`;\nconsole.log(greet(\"Coder\"));\n```"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "81e50944-1bf8-4cbf-9cd7-509916a6ffb0",
+        "prompt": "My preferred language is Python. Give a tiny list comprehension example."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "81e50944-1bf8-4cbf-9cd7-509916a6ffb0",
+        "response": "Here is a tiny Python list comprehension example that takes a list of numbers and squares each one:\n\n```python\nnumbers = [1, 2, 3, 4]\nsquares = [n * n for n in numbers]\n\nprint(squares)  # Output: [1, 4, 9, 16]\n```\n\nHow does this feel to you? We can break it down or make it a bit more advanced (like adding a `if` condition) whenever you're ready!"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "mongo"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "5ee9cc63-58ba-4232-96f7-67c221ed8ed0",
+        "prompt": "My preferred language is JavaScript. Explain const in two sentences."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "5ee9cc63-58ba-4232-96f7-67c221ed8ed0",
+        "response": "In JavaScript, `const` is used to declare a variable with a value that cannot be reassigned later in your code. \n\nFor example, `const score = 10;` locks `score` to `10`, and trying to change it later like `score = 15;` will cause an error."
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/mode",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mode": "mongo"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "id": "5ee9cc63-58ba-4232-96f7-67c221ed8ed0",
+          "title": "My preferred language is JavaScript. Explain const in two sentences.",
+          "updatedAt": "2026-12-13T14:24:11.723Z"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/conversations/5ee9cc63-58ba-4232-96f7-67c221ed8ed0/messages",
+      "request": null,
+      "status": 200,
+      "response": {
+        "conversationId": "5ee9cc63-58ba-4232-96f7-67c221ed8ed0",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My preferred language is JavaScript. Explain const in two sentences."
+          },
+          {
+            "role": "assistant",
+            "content": "In JavaScript, `const` is used to declare a variable with a value that cannot be reassigned later in your code. \n\nFor example, `const score = 10;` locks `score` to `10`, and trying to change it later like `score = 15;` will cause an error."
+          }
+        ]
+      }
+    }
+  ]
+}

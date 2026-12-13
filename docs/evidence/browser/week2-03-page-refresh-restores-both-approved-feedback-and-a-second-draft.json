@@ -10,11 +10,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -22,7 +22,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -33,13 +33,13 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78b02752746af34f440",
-          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eab085590e5a3eceb5ed9",
+          "goalId": "6b1eaafd22e756e7a3a52021",
           "generatedPlan": "Learner-approved synthetic plan",
           "source": "ai",
-          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
-          "createdAt": "2026-12-13T14:11:23.138Z",
-          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "confirmationKey": "29efc326ce8fd30fe7798d9e0715b837513c7f666067e43a6ab6d8f5455bfcdd",
+          "createdAt": "2026-12-13T14:26:16.638Z",
+          "updatedAt": "2026-12-13T14:26:16.638Z",
           "__v": 0
         }
       ]
@@ -51,34 +51,34 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd0429e",
+          "_id": "6b1eaafd22e756e7a3a52029",
           "title": "Synthetic Express assignment",
           "__v": 0,
           "assignmentInstructions": "Build a validated Express endpoint with controlled failures.",
-          "createdAt": "2026-12-13T14:11:10.435Z",
+          "createdAt": "2026-12-13T14:26:05.772Z",
           "criteria": [
             {
               "name": "Functionality",
               "description": "Assess supplied evidence of functionality. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f434"
+              "_id": "6b1eaafd5590e5a3eceb5ecd"
             },
             {
               "name": "Validation",
               "description": "Assess supplied evidence of validation. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f435"
+              "_id": "6b1eaafd5590e5a3eceb5ece"
             },
             {
               "name": "Error handling",
               "description": "Assess supplied evidence of error handling. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f436"
+              "_id": "6b1eaafd5590e5a3eceb5ecf"
             },
             {
               "name": "Code organization",
               "description": "Assess supplied evidence of code organization. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f437"
+              "_id": "6b1eaafd5590e5a3eceb5ed0"
             }
           ],
-          "updatedAt": "2026-12-13T14:11:10.435Z"
+          "updatedAt": "2026-12-13T14:26:05.772Z"
         }
       ]
     },
@@ -89,31 +89,31 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eaafd22e756e7a3a5202b",
           "projectName": "Synthetic task API",
           "__v": 0,
           "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
-          "createdAt": "2026-12-13T14:11:10.448Z",
-          "rubricId": "6b1ea77e1fc3965e5dd0429e",
+          "createdAt": "2026-12-13T14:26:05.779Z",
+          "rubricId": "6b1eaafd22e756e7a3a52029",
           "status": "reviewed",
           "summary": "A task endpoint validates a required title. No execution evidence supplied.",
-          "updatedAt": "2026-12-13T14:11:26.069Z"
+          "updatedAt": "2026-12-13T14:26:19.594Z"
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "path": "/api/submissions/6b1eaafd22e756e7a3a5202b/reviews",
       "request": null,
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78d02752746af34f444",
-          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eab0b5590e5a3eceb5edd",
+          "submissionId": "6b1eaafd22e756e7a3a5202b",
           "draftFeedback": "Synthetic response for browser verification",
           "status": "approved",
-          "createdAt": "2026-12-13T14:11:25.849Z",
-          "updatedAt": "2026-12-13T14:11:26.064Z",
+          "createdAt": "2026-12-13T14:26:19.424Z",
+          "updatedAt": "2026-12-13T14:26:19.589Z",
           "__v": 0,
           "finalFeedback": "Instructor-approved browser feedback"
         }
@@ -121,16 +121,16 @@
     },
     {
       "method": "POST",
-      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "path": "/api/submissions/6b1eaafd22e756e7a3a5202b/reviews",
       "request": {},
       "status": 201,
       "response": {
-        "submissionId": "6b1ea77e1fc3965e5dd042a0",
+        "submissionId": "6b1eaafd22e756e7a3a5202b",
         "draftFeedback": "Synthetic response for browser verification",
         "status": "draft",
-        "_id": "6b1ea78f02752746af34f445",
-        "createdAt": "2026-12-13T14:11:27.260Z",
-        "updatedAt": "2026-12-13T14:11:27.260Z",
+        "_id": "6b1eab0c5590e5a3eceb5ede",
+        "createdAt": "2026-12-13T14:26:20.334Z",
+        "updatedAt": "2026-12-13T14:26:20.334Z",
         "__v": 0
       }
     },
@@ -141,40 +141,40 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eaafd22e756e7a3a5202b",
           "projectName": "Synthetic task API",
           "__v": 0,
           "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
-          "createdAt": "2026-12-13T14:11:10.448Z",
-          "rubricId": "6b1ea77e1fc3965e5dd0429e",
+          "createdAt": "2026-12-13T14:26:05.779Z",
+          "rubricId": "6b1eaafd22e756e7a3a52029",
           "status": "reviewed",
           "summary": "A task endpoint validates a required title. No execution evidence supplied.",
-          "updatedAt": "2026-12-13T14:11:26.069Z"
+          "updatedAt": "2026-12-13T14:26:19.594Z"
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "path": "/api/submissions/6b1eaafd22e756e7a3a5202b/reviews",
       "request": null,
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78f02752746af34f445",
-          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eab0c5590e5a3eceb5ede",
+          "submissionId": "6b1eaafd22e756e7a3a5202b",
           "draftFeedback": "Synthetic response for browser verification",
           "status": "draft",
-          "createdAt": "2026-12-13T14:11:27.260Z",
-          "updatedAt": "2026-12-13T14:11:27.260Z",
+          "createdAt": "2026-12-13T14:26:20.334Z",
+          "updatedAt": "2026-12-13T14:26:20.334Z",
           "__v": 0
         },
         {
-          "_id": "6b1ea78d02752746af34f444",
-          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eab0b5590e5a3eceb5edd",
+          "submissionId": "6b1eaafd22e756e7a3a5202b",
           "draftFeedback": "Synthetic response for browser verification",
           "status": "approved",
-          "createdAt": "2026-12-13T14:11:25.849Z",
-          "updatedAt": "2026-12-13T14:11:26.064Z",
+          "createdAt": "2026-12-13T14:26:19.424Z",
+          "updatedAt": "2026-12-13T14:26:19.589Z",
           "__v": 0,
           "finalFeedback": "Instructor-approved browser feedback"
         }
@@ -187,11 +187,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -199,7 +199,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -210,13 +210,13 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78b02752746af34f440",
-          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eab085590e5a3eceb5ed9",
+          "goalId": "6b1eaafd22e756e7a3a52021",
           "generatedPlan": "Learner-approved synthetic plan",
           "source": "ai",
-          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
-          "createdAt": "2026-12-13T14:11:23.138Z",
-          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "confirmationKey": "29efc326ce8fd30fe7798d9e0715b837513c7f666067e43a6ab6d8f5455bfcdd",
+          "createdAt": "2026-12-13T14:26:16.638Z",
+          "updatedAt": "2026-12-13T14:26:16.638Z",
           "__v": 0
         }
       ]
@@ -228,34 +228,34 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd0429e",
+          "_id": "6b1eaafd22e756e7a3a52029",
           "title": "Synthetic Express assignment",
           "__v": 0,
           "assignmentInstructions": "Build a validated Express endpoint with controlled failures.",
-          "createdAt": "2026-12-13T14:11:10.435Z",
+          "createdAt": "2026-12-13T14:26:05.772Z",
           "criteria": [
             {
               "name": "Functionality",
               "description": "Assess supplied evidence of functionality. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f434"
+              "_id": "6b1eaafd5590e5a3eceb5ecd"
             },
             {
               "name": "Validation",
               "description": "Assess supplied evidence of validation. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f435"
+              "_id": "6b1eaafd5590e5a3eceb5ece"
             },
             {
               "name": "Error handling",
               "description": "Assess supplied evidence of error handling. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f436"
+              "_id": "6b1eaafd5590e5a3eceb5ecf"
             },
             {
               "name": "Code organization",
               "description": "Assess supplied evidence of code organization. Flag missing evidence.",
-              "_id": "6b1ea77e02752746af34f437"
+              "_id": "6b1eaafd5590e5a3eceb5ed0"
             }
           ],
-          "updatedAt": "2026-12-13T14:11:10.435Z"
+          "updatedAt": "2026-12-13T14:26:05.772Z"
         }
       ]
     },
@@ -266,40 +266,40 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eaafd22e756e7a3a5202b",
           "projectName": "Synthetic task API",
           "__v": 0,
           "codeExcerpt": "app.post(\"/tasks\", (req,res) => { if (!req.body.title?.trim()) return res.status(400).json({error:\"title required\"}); res.status(201).json({title:req.body.title}); });",
-          "createdAt": "2026-12-13T14:11:10.448Z",
-          "rubricId": "6b1ea77e1fc3965e5dd0429e",
+          "createdAt": "2026-12-13T14:26:05.779Z",
+          "rubricId": "6b1eaafd22e756e7a3a52029",
           "status": "reviewed",
           "summary": "A task endpoint validates a required title. No execution evidence supplied.",
-          "updatedAt": "2026-12-13T14:11:26.069Z"
+          "updatedAt": "2026-12-13T14:26:19.594Z"
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/submissions/6b1ea77e1fc3965e5dd042a0/reviews",
+      "path": "/api/submissions/6b1eaafd22e756e7a3a5202b/reviews",
       "request": null,
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78f02752746af34f445",
-          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eab0c5590e5a3eceb5ede",
+          "submissionId": "6b1eaafd22e756e7a3a5202b",
           "draftFeedback": "Synthetic response for browser verification",
           "status": "draft",
-          "createdAt": "2026-12-13T14:11:27.260Z",
-          "updatedAt": "2026-12-13T14:11:27.260Z",
+          "createdAt": "2026-12-13T14:26:20.334Z",
+          "updatedAt": "2026-12-13T14:26:20.334Z",
           "__v": 0
         },
         {
-          "_id": "6b1ea78d02752746af34f444",
-          "submissionId": "6b1ea77e1fc3965e5dd042a0",
+          "_id": "6b1eab0b5590e5a3eceb5edd",
+          "submissionId": "6b1eaafd22e756e7a3a5202b",
           "draftFeedback": "Synthetic response for browser verification",
           "status": "approved",
-          "createdAt": "2026-12-13T14:11:25.849Z",
-          "updatedAt": "2026-12-13T14:11:26.064Z",
+          "createdAt": "2026-12-13T14:26:19.424Z",
+          "updatedAt": "2026-12-13T14:26:19.589Z",
           "__v": 0,
           "finalFeedback": "Instructor-approved browser feedback"
         }

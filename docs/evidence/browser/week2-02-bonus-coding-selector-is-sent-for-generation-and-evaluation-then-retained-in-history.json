@@ -10,11 +10,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -22,7 +22,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -40,36 +40,36 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd0429a",
-          "experienceLevel": "Beginner",
+          "_id": "6b1eaafd22e756e7a3a52025",
           "role": "Frontend Developer",
+          "experienceLevel": "Beginner",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.368Z",
+          "createdAt": "2026-12-13T14:26:05.732Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.368Z"
+          "updatedAt": "2026-12-13T14:26:05.732Z"
         },
         {
-          "_id": "6b1ea77e1fc3965e5dd0429c",
+          "_id": "6b1eaafd22e756e7a3a52027",
           "role": "Frontend Developer",
           "experienceLevel": "Advanced",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.432Z",
+          "createdAt": "2026-12-13T14:26:05.770Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.432Z"
+          "updatedAt": "2026-12-13T14:26:05.770Z"
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/profiles/6b1ea77e1fc3965e5dd0429c/reviews",
+      "path": "/api/profiles/6b1eaafd22e756e7a3a52027/reviews",
       "request": null,
       "status": 200,
       "response": []
@@ -78,18 +78,18 @@
       "method": "POST",
       "path": "/api/practice/generate",
       "request": {
-        "profileId": "6b1ea77e1fc3965e5dd0429c",
+        "profileId": "6b1eaafd22e756e7a3a52027",
         "questionCount": 5,
         "rubric": "coding"
       },
       "status": 201,
       "response": {
-        "profileId": "6b1ea77e1fc3965e5dd0429c",
+        "profileId": "6b1eaafd22e756e7a3a52027",
         "questionsText": "Synthetic response for browser verification",
         "rubric": "coding",
-        "_id": "6b1ea78902752746af34f43e",
-        "createdAt": "2026-12-13T14:11:21.312Z",
-        "updatedAt": "2026-12-13T14:11:21.312Z",
+        "_id": "6b1eab065590e5a3eceb5ed7",
+        "createdAt": "2026-12-13T14:26:14.644Z",
+        "updatedAt": "2026-12-13T14:26:14.644Z",
         "__v": 0
       }
     },
@@ -97,39 +97,39 @@
       "method": "POST",
       "path": "/api/practice/review",
       "request": {
-        "profileId": "6b1ea77e1fc3965e5dd0429c",
+        "profileId": "6b1eaafd22e756e7a3a52027",
         "rubric": "coding",
         "question": "Implement a counter",
         "answer": "function counter(){let n=0;return ()=>++n;}"
       },
       "status": 201,
       "response": {
-        "profileId": "6b1ea77e1fc3965e5dd0429c",
+        "profileId": "6b1eaafd22e756e7a3a52027",
         "question": "Implement a counter",
         "answer": "function counter(){let n=0;return ()=>++n;}",
         "feedback": "Synthetic response for browser verification",
         "rubric": "coding",
-        "_id": "6b1ea78902752746af34f43f",
-        "createdAt": "2026-12-13T14:11:21.741Z",
-        "updatedAt": "2026-12-13T14:11:21.741Z",
+        "_id": "6b1eab075590e5a3eceb5ed8",
+        "createdAt": "2026-12-13T14:26:15.038Z",
+        "updatedAt": "2026-12-13T14:26:15.038Z",
         "__v": 0
       }
     },
     {
       "method": "GET",
-      "path": "/api/profiles/6b1ea77e1fc3965e5dd0429c/reviews",
+      "path": "/api/profiles/6b1eaafd22e756e7a3a52027/reviews",
       "request": null,
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78902752746af34f43f",
-          "profileId": "6b1ea77e1fc3965e5dd0429c",
+          "_id": "6b1eab075590e5a3eceb5ed8",
+          "profileId": "6b1eaafd22e756e7a3a52027",
           "question": "Implement a counter",
           "answer": "function counter(){let n=0;return ()=>++n;}",
           "feedback": "Synthetic response for browser verification",
           "rubric": "coding",
-          "createdAt": "2026-12-13T14:11:21.741Z",
-          "updatedAt": "2026-12-13T14:11:21.741Z",
+          "createdAt": "2026-12-13T14:26:15.038Z",
+          "updatedAt": "2026-12-13T14:26:15.038Z",
           "__v": 0
         }
       ]

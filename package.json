@@ -17,6 +17,7 @@
     "build": "vite build week-2 && vite build week-3",
     "test:browser": "playwright test",
     "acceptance": "node scripts/acceptance.js",
+    "screenshots": "node scripts/screenshots.js",
     "db:local": "node scripts/local-mongo.js",
     "format:check": "prettier --check \"{shared,scripts,test,week-2,week-3}/**/*.{js,jsx,css,json,html}\" package.json playwright.config.js"
   },

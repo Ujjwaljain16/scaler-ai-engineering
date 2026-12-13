@@ -61,7 +61,10 @@ test('week3/03: Mongo history reopens after browser refresh and isolates new cha
     .getByRole('button', { name: 'Persistent synthetic browser chat', exact: true })
     .click();
   await expect(page.locator('.message')).toHaveCount(2);
-  await page.screenshot({ path: 'docs/evidence/week3-mongo-browser.png', fullPage: true });
+  await page.screenshot({
+    path: 'test-results/screenshots/week3-mongo-browser.png',
+    fullPage: true,
+  });
 });
 test('week3/02: stable UUID per chat, New Chat, switching and loading guard', async ({ page }) => {
   const sent = [];
@@ -87,7 +90,7 @@ test('week3/02: stable UUID per chat, New Chat, switching and loading guard', as
   await page.getByRole('button', { name: 'I prefer JavaScript', exact: true }).click();
   await expect(page.locator('.message')).toHaveCount(4);
   await expect(page.getByText(`Conversation: ${sent[0].conversationId}`)).toBeVisible();
-  await page.screenshot({ path: 'docs/evidence/week3-map-browser.png', fullPage: true });
+  await page.screenshot({ path: 'test-results/screenshots/week3-map-browser.png', fullPage: true });
 });
 test('week3/02: 502 displays error without fabricating messages; empty input blocked', async ({
   page,
@@ -163,7 +166,10 @@ test('week2/02 bonus: coding selector is sent for generation and evaluation, the
   await page.getByRole('button', { name: 'Evaluate and save' }).click();
   await expect(page.getByText('coding rubric', { exact: true })).toBeVisible();
   expect(sent.map((r) => r.rubric)).toEqual(['coding', 'coding']);
-  await page.screenshot({ path: 'docs/evidence/week2-interview-browser.png', fullPage: true });
+  await page.screenshot({
+    path: 'test-results/screenshots/week2-interview-browser.png',
+    fullPage: true,
+  });
 });
 test('week2/01: preview, regenerate, editable confirmation and saved plan', async ({ page }) => {
   await page.goto('http://127.0.0.1:5172');
@@ -175,7 +181,10 @@ test('week2/01: preview, regenerate, editable confirmation and saved plan', asyn
   await page.getByLabel('Editable preview').fill('Learner-approved synthetic plan');
   await page.getByRole('button', { name: 'Confirm and save draft' }).click();
   await expect(page.getByText('Learner-approved synthetic plan', { exact: true })).toBeVisible();
-  await page.screenshot({ path: 'docs/evidence/week2-planner-browser.png', fullPage: true });
+  await page.screenshot({
+    path: 'test-results/screenshots/week2-planner-browser.png',
+    fullPage: true,
+  });
 });
 test('week2/02: profile creation, questions and persisted feedback on refresh', async ({
   page,
@@ -217,7 +226,10 @@ test('week2/03: draft remains unapproved until edited and explicitly approved', 
   await expect(
     page.getByText('Instructor-approved browser feedback', { exact: true }),
   ).toBeVisible();
-  await page.screenshot({ path: 'docs/evidence/week2-review-browser.png', fullPage: true });
+  await page.screenshot({
+    path: 'test-results/screenshots/week2-review-browser.png',
+    fullPage: true,
+  });
 });
 test('week2/03: page refresh restores both approved feedback and a second draft', async ({
   page,

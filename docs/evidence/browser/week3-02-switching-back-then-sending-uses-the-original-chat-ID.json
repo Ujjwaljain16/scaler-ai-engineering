@@ -16,12 +16,12 @@
       "method": "POST",
       "path": "/api/tutor/chat",
       "request": {
-        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "conversationId": "8bc79774-dc5c-479e-8ee1-bcaf966e6486",
         "prompt": "Synthetic original A"
       },
       "status": 200,
       "response": {
-        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "conversationId": "8bc79774-dc5c-479e-8ee1-bcaf966e6486",
         "response": "Synthetic response for browser verification"
       }
     },
@@ -29,12 +29,12 @@
       "method": "POST",
       "path": "/api/tutor/chat",
       "request": {
-        "conversationId": "68316c44-4f3c-41e8-8e1e-f53f40093f78",
+        "conversationId": "31dac118-a3fe-4fb2-95b8-252ed66b3650",
         "prompt": "Synthetic separate B"
       },
       "status": 200,
       "response": {
-        "conversationId": "68316c44-4f3c-41e8-8e1e-f53f40093f78",
+        "conversationId": "31dac118-a3fe-4fb2-95b8-252ed66b3650",
         "response": "Synthetic response for browser verification"
       }
     },
@@ -42,12 +42,12 @@
       "method": "POST",
       "path": "/api/tutor/chat",
       "request": {
-        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "conversationId": "8bc79774-dc5c-479e-8ee1-bcaf966e6486",
         "prompt": "Follow up A"
       },
       "status": 200,
       "response": {
-        "conversationId": "7b54ccb8-7f9e-4f7d-b7fc-8dfab00a7f5e",
+        "conversationId": "8bc79774-dc5c-479e-8ee1-bcaf966e6486",
         "response": "Synthetic response for browser verification"
       }
     }

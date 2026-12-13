@@ -10,6 +10,16 @@ The same API has four explicitly selectable implementations so every required in
 | 02 | map | [React UI](02-multi-chat-frontend/main.jsx) | Stable UUIDs, New Chat, switching, local transcripts |
 | 03 | mongo | [MongoDB storage](03-persistent-conversation-memory/) | Persistent metadata and messages, history APIs, UI reopening |
 
+## Screenshots
+
+Real Gemini responses, synthetic data. Click to enlarge.
+
+| Memory-enabled tutor | Separate conversations | Saved history reopened after refresh |
+|---|---|---|
+| [![Memory tutor](../docs/evidence/screenshots/week3-memory-tutor.png)](../docs/evidence/screenshots/week3-memory-tutor.png) | [![Multiple chats](../docs/evidence/screenshots/week3-multi-chat.png)](../docs/evidence/screenshots/week3-multi-chat.png) | [![Persistent history](../docs/evidence/screenshots/week3-persistent-history.png)](../docs/evidence/screenshots/week3-persistent-history.png) |
+
+[Captured browser requests and responses](../docs/evidence/screenshots/requests.json). Regenerate with `npm run screenshots`.
+
 ## Run from the repository root
 
 ```powershell

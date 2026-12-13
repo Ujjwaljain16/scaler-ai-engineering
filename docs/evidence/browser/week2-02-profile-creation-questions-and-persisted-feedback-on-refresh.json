@@ -10,11 +10,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -22,7 +22,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -33,13 +33,13 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78b02752746af34f440",
-          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eab085590e5a3eceb5ed9",
+          "goalId": "6b1eaafd22e756e7a3a52021",
           "generatedPlan": "Learner-approved synthetic plan",
           "source": "ai",
-          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
-          "createdAt": "2026-12-13T14:11:23.138Z",
-          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "confirmationKey": "29efc326ce8fd30fe7798d9e0715b837513c7f666067e43a6ab6d8f5455bfcdd",
+          "createdAt": "2026-12-13T14:26:16.638Z",
+          "updatedAt": "2026-12-13T14:26:16.638Z",
           "__v": 0
         }
       ]
@@ -51,30 +51,30 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd0429a",
-          "experienceLevel": "Beginner",
+          "_id": "6b1eaafd22e756e7a3a52025",
           "role": "Frontend Developer",
+          "experienceLevel": "Beginner",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.368Z",
+          "createdAt": "2026-12-13T14:26:05.732Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.368Z"
+          "updatedAt": "2026-12-13T14:26:05.732Z"
         },
         {
-          "_id": "6b1ea77e1fc3965e5dd0429c",
+          "_id": "6b1eaafd22e756e7a3a52027",
           "role": "Frontend Developer",
           "experienceLevel": "Advanced",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.432Z",
+          "createdAt": "2026-12-13T14:26:05.770Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.432Z"
+          "updatedAt": "2026-12-13T14:26:05.770Z"
         }
       ]
     },
@@ -97,9 +97,9 @@
           "JavaScript",
           "React"
         ],
-        "_id": "6b1ea78c02752746af34f441",
-        "createdAt": "2026-12-13T14:11:24.069Z",
-        "updatedAt": "2026-12-13T14:11:24.069Z",
+        "_id": "6b1eab095590e5a3eceb5eda",
+        "createdAt": "2026-12-13T14:26:17.474Z",
+        "updatedAt": "2026-12-13T14:26:17.474Z",
         "__v": 0
       }
     },
@@ -110,48 +110,48 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd0429a",
-          "experienceLevel": "Beginner",
+          "_id": "6b1eaafd22e756e7a3a52025",
           "role": "Frontend Developer",
+          "experienceLevel": "Beginner",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.368Z",
+          "createdAt": "2026-12-13T14:26:05.732Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.368Z"
+          "updatedAt": "2026-12-13T14:26:05.732Z"
         },
         {
-          "_id": "6b1ea77e1fc3965e5dd0429c",
+          "_id": "6b1eaafd22e756e7a3a52027",
           "role": "Frontend Developer",
           "experienceLevel": "Advanced",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.432Z",
+          "createdAt": "2026-12-13T14:26:05.770Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.432Z"
+          "updatedAt": "2026-12-13T14:26:05.770Z"
         },
         {
-          "_id": "6b1ea78c02752746af34f441",
+          "_id": "6b1eab095590e5a3eceb5eda",
           "role": "Synthetic browser profile",
           "experienceLevel": "Beginner",
           "topics": [
             "JavaScript",
             "React"
           ],
-          "createdAt": "2026-12-13T14:11:24.069Z",
-          "updatedAt": "2026-12-13T14:11:24.069Z",
+          "createdAt": "2026-12-13T14:26:17.474Z",
+          "updatedAt": "2026-12-13T14:26:17.474Z",
           "__v": 0
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/profiles/6b1ea78c02752746af34f441/reviews",
+      "path": "/api/profiles/6b1eab095590e5a3eceb5eda/reviews",
       "request": null,
       "status": 200,
       "response": []
@@ -160,18 +160,18 @@
       "method": "POST",
       "path": "/api/practice/generate",
       "request": {
-        "profileId": "6b1ea78c02752746af34f441",
+        "profileId": "6b1eab095590e5a3eceb5eda",
         "questionCount": 5,
         "rubric": "conceptual"
       },
       "status": 201,
       "response": {
-        "profileId": "6b1ea78c02752746af34f441",
+        "profileId": "6b1eab095590e5a3eceb5eda",
         "questionsText": "Synthetic response for browser verification",
         "rubric": "conceptual",
-        "_id": "6b1ea78c02752746af34f442",
-        "createdAt": "2026-12-13T14:11:24.382Z",
-        "updatedAt": "2026-12-13T14:11:24.382Z",
+        "_id": "6b1eab095590e5a3eceb5edb",
+        "createdAt": "2026-12-13T14:26:17.777Z",
+        "updatedAt": "2026-12-13T14:26:17.777Z",
         "__v": 0
       }
     },
@@ -179,39 +179,39 @@
       "method": "POST",
       "path": "/api/practice/review",
       "request": {
-        "profileId": "6b1ea78c02752746af34f441",
+        "profileId": "6b1eab095590e5a3eceb5eda",
         "rubric": "conceptual",
         "question": "Explain closures",
         "answer": "Functions retain lexical scope."
       },
       "status": 201,
       "response": {
-        "profileId": "6b1ea78c02752746af34f441",
+        "profileId": "6b1eab095590e5a3eceb5eda",
         "question": "Explain closures",
         "answer": "Functions retain lexical scope.",
         "feedback": "Synthetic response for browser verification",
         "rubric": "conceptual",
-        "_id": "6b1ea78c02752746af34f443",
-        "createdAt": "2026-12-13T14:11:24.745Z",
-        "updatedAt": "2026-12-13T14:11:24.745Z",
+        "_id": "6b1eab0a5590e5a3eceb5edc",
+        "createdAt": "2026-12-13T14:26:18.073Z",
+        "updatedAt": "2026-12-13T14:26:18.073Z",
         "__v": 0
       }
     },
     {
       "method": "GET",
-      "path": "/api/profiles/6b1ea78c02752746af34f441/reviews",
+      "path": "/api/profiles/6b1eab095590e5a3eceb5eda/reviews",
       "request": null,
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78c02752746af34f443",
-          "profileId": "6b1ea78c02752746af34f441",
+          "_id": "6b1eab0a5590e5a3eceb5edc",
+          "profileId": "6b1eab095590e5a3eceb5eda",
           "question": "Explain closures",
           "answer": "Functions retain lexical scope.",
           "feedback": "Synthetic response for browser verification",
           "rubric": "conceptual",
-          "createdAt": "2026-12-13T14:11:24.745Z",
-          "updatedAt": "2026-12-13T14:11:24.745Z",
+          "createdAt": "2026-12-13T14:26:18.073Z",
+          "updatedAt": "2026-12-13T14:26:18.073Z",
           "__v": 0
         }
       ]
@@ -223,11 +223,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -235,7 +235,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -246,13 +246,13 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78b02752746af34f440",
-          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eab085590e5a3eceb5ed9",
+          "goalId": "6b1eaafd22e756e7a3a52021",
           "generatedPlan": "Learner-approved synthetic plan",
           "source": "ai",
-          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
-          "createdAt": "2026-12-13T14:11:23.138Z",
-          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "confirmationKey": "29efc326ce8fd30fe7798d9e0715b837513c7f666067e43a6ab6d8f5455bfcdd",
+          "createdAt": "2026-12-13T14:26:16.638Z",
+          "updatedAt": "2026-12-13T14:26:16.638Z",
           "__v": 0
         }
       ]
@@ -264,60 +264,60 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd0429a",
-          "experienceLevel": "Beginner",
+          "_id": "6b1eaafd22e756e7a3a52025",
           "role": "Frontend Developer",
+          "experienceLevel": "Beginner",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.368Z",
+          "createdAt": "2026-12-13T14:26:05.732Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.368Z"
+          "updatedAt": "2026-12-13T14:26:05.732Z"
         },
         {
-          "_id": "6b1ea77e1fc3965e5dd0429c",
+          "_id": "6b1eaafd22e756e7a3a52027",
           "role": "Frontend Developer",
           "experienceLevel": "Advanced",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.432Z",
+          "createdAt": "2026-12-13T14:26:05.770Z",
           "topics": [
             "JavaScript",
             "React",
             "browser APIs"
           ],
-          "updatedAt": "2026-12-13T14:11:10.432Z"
+          "updatedAt": "2026-12-13T14:26:05.770Z"
         },
         {
-          "_id": "6b1ea78c02752746af34f441",
+          "_id": "6b1eab095590e5a3eceb5eda",
           "role": "Synthetic browser profile",
           "experienceLevel": "Beginner",
           "topics": [
             "JavaScript",
             "React"
           ],
-          "createdAt": "2026-12-13T14:11:24.069Z",
-          "updatedAt": "2026-12-13T14:11:24.069Z",
+          "createdAt": "2026-12-13T14:26:17.474Z",
+          "updatedAt": "2026-12-13T14:26:17.474Z",
           "__v": 0
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/profiles/6b1ea78c02752746af34f441/reviews",
+      "path": "/api/profiles/6b1eab095590e5a3eceb5eda/reviews",
       "request": null,
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78c02752746af34f443",
-          "profileId": "6b1ea78c02752746af34f441",
+          "_id": "6b1eab0a5590e5a3eceb5edc",
+          "profileId": "6b1eab095590e5a3eceb5eda",
           "question": "Explain closures",
           "answer": "Functions retain lexical scope.",
           "feedback": "Synthetic response for browser verification",
           "rubric": "conceptual",
-          "createdAt": "2026-12-13T14:11:24.745Z",
-          "updatedAt": "2026-12-13T14:11:24.745Z",
+          "createdAt": "2026-12-13T14:26:18.073Z",
+          "updatedAt": "2026-12-13T14:26:18.073Z",
           "__v": 0
         }
       ]

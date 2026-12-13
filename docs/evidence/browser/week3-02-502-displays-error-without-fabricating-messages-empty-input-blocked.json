@@ -16,7 +16,7 @@
       "method": "POST",
       "path": "/api/tutor/chat",
       "request": {
-        "conversationId": "1b60b71b-eb63-457d-9f5a-07b0c96c6ca0",
+        "conversationId": "a45b62ef-dc6f-478e-928e-3179a719fde0",
         "prompt": "__fail__"
       },
       "status": 502,

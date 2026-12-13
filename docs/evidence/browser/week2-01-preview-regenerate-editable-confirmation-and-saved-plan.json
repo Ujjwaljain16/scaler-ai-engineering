@@ -10,11 +10,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -22,7 +22,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -37,52 +37,52 @@
       "method": "POST",
       "path": "/api/plans/preview",
       "request": {
-        "goalId": "6b1ea77e1fc3965e5dd04297"
+        "goalId": "6b1eaafd22e756e7a3a52021"
       },
       "status": 200,
       "response": {
-        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "goalId": "6b1eaafd22e756e7a3a52021",
         "days": 5,
         "availableHours": 7.5,
         "generatedPlan": "Synthetic response for browser verification",
-        "goalVersion": "2026-12-13T14:11:10.319Z",
-        "previewId": "42adeb89-0d44-4f43-aaec-271a1967cbeb"
+        "goalVersion": "2026-12-13T14:26:05.710Z",
+        "previewId": "9b350881-930f-49c1-a6b1-d7dd4ddcf1a1"
       }
     },
     {
       "method": "POST",
       "path": "/api/plans/preview",
       "request": {
-        "goalId": "6b1ea77e1fc3965e5dd04297"
+        "goalId": "6b1eaafd22e756e7a3a52021"
       },
       "status": 200,
       "response": {
-        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "goalId": "6b1eaafd22e756e7a3a52021",
         "days": 5,
         "availableHours": 7.5,
         "generatedPlan": "Synthetic response for browser verification",
-        "goalVersion": "2026-12-13T14:11:10.319Z",
-        "previewId": "e6ab5bec-28f9-485f-a926-d4dbd319b140"
+        "goalVersion": "2026-12-13T14:26:05.710Z",
+        "previewId": "b5ed789f-3ffe-4c13-9d2a-13a7ca2aa442"
       }
     },
     {
       "method": "POST",
       "path": "/api/plans/confirm",
       "request": {
-        "goalId": "6b1ea77e1fc3965e5dd04297",
-        "goalVersion": "2026-12-13T14:11:10.319Z",
-        "previewId": "e6ab5bec-28f9-485f-a926-d4dbd319b140",
+        "goalId": "6b1eaafd22e756e7a3a52021",
+        "goalVersion": "2026-12-13T14:26:05.710Z",
+        "previewId": "b5ed789f-3ffe-4c13-9d2a-13a7ca2aa442",
         "generatedPlan": "Learner-approved synthetic plan"
       },
       "status": 201,
       "response": {
-        "goalId": "6b1ea77e1fc3965e5dd04297",
+        "goalId": "6b1eaafd22e756e7a3a52021",
         "generatedPlan": "Learner-approved synthetic plan",
         "source": "ai",
-        "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
-        "_id": "6b1ea78b02752746af34f440",
-        "createdAt": "2026-12-13T14:11:23.138Z",
-        "updatedAt": "2026-12-13T14:11:23.138Z",
+        "confirmationKey": "29efc326ce8fd30fe7798d9e0715b837513c7f666067e43a6ab6d8f5455bfcdd",
+        "_id": "6b1eab085590e5a3eceb5ed9",
+        "createdAt": "2026-12-13T14:26:16.638Z",
+        "updatedAt": "2026-12-13T14:26:16.638Z",
         "__v": 0
       }
     },
@@ -93,11 +93,11 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eaafd22e756e7a3a52021",
           "title": "React foundations (synthetic)",
           "__v": 0,
-          "createdAt": "2026-12-13T14:11:10.319Z",
-          "deadline": "2026-12-17T14:11:10.316Z",
+          "createdAt": "2026-12-13T14:26:05.710Z",
+          "deadline": "2026-12-17T14:26:05.708Z",
           "hoursPerDay": 1.5,
           "proficiency": "Beginner",
           "topics": [
@@ -105,7 +105,7 @@
             "Routing",
             "Redux"
           ],
-          "updatedAt": "2026-12-13T14:11:10.319Z"
+          "updatedAt": "2026-12-13T14:26:05.710Z"
         }
       ]
     },
@@ -116,13 +116,13 @@
       "status": 200,
       "response": [
         {
-          "_id": "6b1ea78b02752746af34f440",
-          "goalId": "6b1ea77e1fc3965e5dd04297",
+          "_id": "6b1eab085590e5a3eceb5ed9",
+          "goalId": "6b1eaafd22e756e7a3a52021",
           "generatedPlan": "Learner-approved synthetic plan",
           "source": "ai",
-          "confirmationKey": "5c78aaaf7e3de47758af6126dac30ab2c563c228c5b2609b104f252ff448df1c",
-          "createdAt": "2026-12-13T14:11:23.138Z",
-          "updatedAt": "2026-12-13T14:11:23.138Z",
+          "confirmationKey": "29efc326ce8fd30fe7798d9e0715b837513c7f666067e43a6ab6d8f5455bfcdd",
+          "createdAt": "2026-12-13T14:26:16.638Z",
+          "updatedAt": "2026-12-13T14:26:16.638Z",
           "__v": 0
         }
       ]

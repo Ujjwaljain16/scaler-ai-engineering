@@ -23,12 +23,12 @@
       "method": "POST",
       "path": "/api/tutor/chat",
       "request": {
-        "conversationId": "eca26055-0edf-468c-8049-031fcd99763b",
+        "conversationId": "030d5fa8-b942-48b7-a5f0-546f597f5f91",
         "prompt": "Persistent synthetic browser chat"
       },
       "status": 200,
       "response": {
-        "conversationId": "eca26055-0edf-468c-8049-031fcd99763b",
+        "conversationId": "030d5fa8-b942-48b7-a5f0-546f597f5f91",
         "response": "Synthetic response for browser verification"
       }
     },
@@ -48,19 +48,19 @@
       "status": 200,
       "response": [
         {
-          "id": "eca26055-0edf-468c-8049-031fcd99763b",
+          "id": "030d5fa8-b942-48b7-a5f0-546f597f5f91",
           "title": "Persistent synthetic browser chat",
-          "updatedAt": "2026-12-13T14:11:14.352Z"
+          "updatedAt": "2026-12-13T14:26:07.825Z"
         }
       ]
     },
     {
       "method": "GET",
-      "path": "/api/conversations/eca26055-0edf-468c-8049-031fcd99763b/messages",
+      "path": "/api/conversations/030d5fa8-b942-48b7-a5f0-546f597f5f91/messages",
       "request": null,
       "status": 200,
       "response": {
-        "conversationId": "eca26055-0edf-468c-8049-031fcd99763b",
+        "conversationId": "030d5fa8-b942-48b7-a5f0-546f597f5f91",
         "messages": [
           {
             "role": "user",

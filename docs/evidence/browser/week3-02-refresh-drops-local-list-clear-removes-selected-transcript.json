@@ -16,18 +16,18 @@
       "method": "POST",
       "path": "/api/tutor/chat",
       "request": {
-        "conversationId": "282a64d8-9ffd-41f6-882d-6f1a97156168",
+        "conversationId": "f2e644bf-7105-4fb0-a1aa-ae123e0082a4",
         "prompt": "Transient synthetic chat"
       },
       "status": 200,
       "response": {
-        "conversationId": "282a64d8-9ffd-41f6-882d-6f1a97156168",
+        "conversationId": "f2e644bf-7105-4fb0-a1aa-ae123e0082a4",
         "response": "Synthetic response for browser verification"
       }
     },
     {
       "method": "DELETE",
-      "path": "/api/tutor/conversations/282a64d8-9ffd-41f6-882d-6f1a97156168",
+      "path": "/api/tutor/conversations/f2e644bf-7105-4fb0-a1aa-ae123e0082a4",
       "request": null,
       "status": 204,
       "response": null

@@ -8,6 +8,16 @@ Three clearly labeled assignments share one Express API and a React dashboard. W
 | 02 | [Interview preparation](02-ai-interview-preparation/) | Interview practice |
 | 03 | [Project reviewer](03-ai-project-reviewer/) | Project reviews |
 
+## Screenshots
+
+Real Gemini responses, synthetic data. Click to enlarge.
+
+| Study plan saved after confirmation | Coding rubric and feedback | Instructor-approved project review |
+|---|---|---|
+| [![Saved study plan](../docs/evidence/screenshots/week2-study-saved.png)](../docs/evidence/screenshots/week2-study-saved.png) | [![Interview feedback](../docs/evidence/screenshots/week2-interview-coding.png)](../docs/evidence/screenshots/week2-interview-coding.png) | [![Approved project review](../docs/evidence/screenshots/week2-project-approval.png)](../docs/evidence/screenshots/week2-project-approval.png) |
+
+[Preview before saving](../docs/evidence/screenshots/week2-study-preview.png) · [Captured browser requests and responses](../docs/evidence/screenshots/requests.json).
+
 ## Run from the repository root
 
 Requires Node 22.12+, npm, a Gemini key and MongoDB. All commands below run from the root, not this folder.
@@ -69,4 +79,4 @@ All three Week 2 bonuses are included:
 
 ## Verification and evidence
 
-From root: `npm test`, `npm run test:browser`, `npm run build`. Browser tests use installed Chrome; install it or adjust `channel` in `playwright.config.js`. Tests start ephemeral real MongoDB and need a download on first use. They use model doubles, not fabricated live responses. `npm run acceptance` runs the real Gemini adapter and writes sanitized [live evidence](../docs/evidence/live-acceptance.md). See [coverage and screenshots](../docs/evidence/README.md), [request examples](requests.http), and [implementation plan](../docs/IMPLEMENTATION-PLAN.md).
+From root: `npm test`, `npm run test:browser`, `npm run build`. Browser tests use installed Chrome; install it or adjust `channel` in `playwright.config.js`. Tests start ephemeral real MongoDB and need a download on first use. They use model doubles. `npm run acceptance` writes [live Gemini evidence](../docs/evidence/live-acceptance.md). `npm run screenshots` captures the real Gemini browser galleries. See [test results and coverage](../docs/evidence/README.md) and [request examples](requests.http).

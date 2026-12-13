@@ -10,9 +10,16 @@ Coursework in JavaScript, with a separate folder and README per week.
 
 Weeks 2/3 use a root npm workspace. Start with `npm ci`, configure the root `.env` from [.env.example](.env.example), then follow the weekly run instructions. `npm run db:local` supplies a local MongoDB with disk persistence; an existing MongoDB also works. Week 1 retains its original standalone setup.
 
-- [Implementation plan](docs/IMPLEMENTATION-PLAN.md)
-- [Official briefs, retained locally](docs/assignment-briefs/)
-- [Verification and evidence](docs/evidence/README.md)
-- [Assignment source](https://github.com/mrinal1224/L-D-AI-Engineering-2028-A/tree/main/assignments)
+## Screenshots
+
+Actual browser captures with Gemini responses and synthetic MongoDB data. Click a screenshot to open it at full size.
+
+| Week 2: interview practice | Week 3: conversation memory |
+|---|---|
+| [![Interview workspace](docs/evidence/screenshots/week2-interview-coding.png)](docs/evidence/screenshots/week2-interview-coding.png) | [![Memory tutor](docs/evidence/screenshots/week3-memory-tutor.png)](docs/evidence/screenshots/week3-memory-tutor.png) |
+
+All six assignments: [Week 2 gallery](week-2/README.md#screenshots) · [Week 3 gallery](week-3/README.md#screenshots).
+
+[Verification and evidence](docs/evidence/README.md)
 
 Keys stay in ignored `.env` files. Use synthetic data and localhost: these classroom apps do not implement authentication.

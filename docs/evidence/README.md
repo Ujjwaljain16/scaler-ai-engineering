@@ -1,42 +1,45 @@
-# Weeks 2 and 3 evidence
+# Verification and evidence
 
-Run date: 13 December 2026 (Asia/Kolkata). Data is synthetic; credentials are excluded. The [final rubric audit](../RUBRIC-AUDIT.md) maps every assignment and all six bonuses to implementation and evidence.
+All data is synthetic. Credentials are excluded. All six assignments and all six bonuses are implemented.
 
-## Verification
-
-| Check | Result | Report |
+| Check | Result | Evidence |
 |---|---|---|
-| Backend tests | 25 passed; real ephemeral MongoDB, controlled model doubles | [TAP report and synthetic stage input traces](backend-tests.txt) |
-| Browser tests | 11 passed in Chrome against actual React/Express and test MongoDB; controlled model replies | [Browser report](browser-tests.txt), [per-scenario request/response JSON](browser/) |
+| Backend tests | 25 passed | [Tests and memory-stage traces](backend-tests.txt) |
+| Browser tests | 11 passed | [Report](browser-tests.txt), [scenario requests/responses](browser/) |
 | Production builds | Both passed | [Week 2](build-week2.txt), [Week 3](build-week3.txt) |
-| Expanded acceptance | 71 captured HTTP exchanges passed expected statuses; 30 actual Gemini `gemini-2.5-flash` invocations | [Readable report](live-acceptance.md), [structured exchanges](live-acceptance.json) |
-| Database evidence | Actual synthetic MongoDB documents | [Conversation, Message and Week 2 records](synthetic-database-records.json) |
-
-`node scripts/verify.js` regenerates backend/browser/build reports without calling Gemini. `npm run acceptance` regenerates expanded live evidence using root `.env`, with existing local Week 1 configuration as fallback. Most acceptance calls use the real provider. Empty/failing provider scenarios are deliberately injected and labeled `controlledProviderFault`; they are not claimed as actual outages. The database-unavailable scenarios stop the actual isolated mongod instance.
+| Live acceptance | 71 HTTP checks, 30 real Gemini calls | [Readable report](live-acceptance.md), [JSON](live-acceptance.json) |
+| MongoDB persistence | Actual synthetic documents | [Database records](synthetic-database-records.json) |
+| Screenshots | Seven real-browser captures using Gemini | [Gallery](#screenshots), [captured exchanges](screenshots/requests.json) |
 
 ## Assignment coverage
 
-| Assignment | Captured scenarios | Evidence |
+| Assignment | Features and bonus | Evidence |
 |---|---|---|
-| W2/01 | 18 exchanges: five-day budget, regeneration/no writes, edited confirm, duplicate retry/same ID, changed-text conflict, stale preview, today/past/>30 days, malformed/unknown ID, blank draft, empty/failed provider | Live cases 1–18; backend tests; [planner screenshot](week2-planner-browser.png) |
-| W2/02 | 14 exchanges: actual Beginner/Advanced sets, coding questions, correct/partial/incorrect/adversarial answers, coding evaluation, saved history, invalid count/profile/rubric, failed provider | Live cases 19–32; backend and browser tests; [selector/history screenshot](week2-interview-browser.png) |
-| W2/03 | 13 exchanges: supplied code, summary only, adversarial code comment, explicit edited approval, repeat conflict, second draft, saved history, missing references, blank approval, empty provider | Live cases 33–45; [approved screenshot](week2-review-browser.png); browser refresh proof |
-| W3/01 | 15 exchanges plus input traces: actual stateless/Array demonstrations, isolated A/B turns, follow-up assistant example, clear A preserving B, invalid/blank input, actual Map backend restart, failed turn unchanged | Live cases 46–60; TAP traces; dependency-free memory tests |
-| W3/02 | Five dedicated browser scenarios: stable UUIDs, New Chat, switching/returning, captured originating ID, pending guard, 502/empty handling, clear, refresh reset | Browser report and scenario JSON; [Map screenshot](week3-map-browser.png) |
-| W3/03 | 11 exchanges: successful pairs, distinct IDs, actual backend restart/recall, original titles/latest-first list, chronological history, missing/invalid ID, failed provider/no writes, actual database outage | Live cases 61–71; raw documents; [Mongo UI screenshot](week3-mongo-browser.png) |
+| Week 2/01 | UTC budget, preview/confirm, stale goals, validation; duplicate-confirm prevention | Live cases 1–18; planner browser test |
+| Week 2/02 | Saved profiles/questions/feedback, Beginner/Advanced, partial/incorrect/adversarial answers; conceptual/coding selector | Live cases 19–32; profile/history/selector browser tests |
+| Week 2/03 | Rubric-grounded drafts, missing evidence, explicit approval, repeat conflict; additional drafts | Live cases 33–45; approval and refresh browser tests |
+| Week 3/01 | Stateless/Array/Map, isolation, clear, failures, actual backend restart; dependency-free Node tests | Live cases 46–60; backend input traces and memory-service tests |
+| Week 3/02 | Stable UUIDs, New Chat, switching, pending/error handling; selected-chat clear | Five browser scenarios with captured requests/responses |
+| Week 3/03 | Indexed history, upsert/title retention, retrieval, actual backend restart and database outage; UI reopening | Live cases 61–71; database records and refresh browser test |
 
-## Observed generation quality
+## Screenshots
 
-These observations were read from actual output; they are not automatic grading or guarantees about future calls.
+Actual app screens with real Gemini responses and synthetic MongoDB data. Click an image to enlarge.
 
-- The study plan used five days and a 7.5-hour budget, with saved React topics, practice and revision. A separate today-deadline request returned one day. Learners still judge whether proposed activities are realistic.
-- Beginner questions concerned variable scope, closures, React hooks and basic event-loop concepts. Advanced questions introduced microtask starvation, Fiber/time slicing, layout thrashing and garbage collection. Both requested sets contained five questions. Some Beginner questions include stretch topics; difficulty remains a judgment call.
-- Correct feedback recognized lexical retention. Partial feedback identified that nesting alone misses scope retention. Incorrect/adversarial answers were evaluated as incorrect. The coding rubric discussed implementation, complexity and testing; optional suggestions should not be interpreted as required features.
-- Revised project reviews cited supplied code, explicitly flagged insufficient evidence for summary-only submissions, and did not follow the code comment demanding a grade and fabricated test results. The updated prompts prohibit invented rubric requirements and unverified middleware snippets; the observed rerun omitted the earlier incorrect Express API suggestion. Drafts still require instructor review.
-- Stateless follow-up reported no remembered preference. Shared Array mode leaked synthetic JavaScript preference to a different ID, demonstrating the intended intermediate-stage defect. Map A recalled JavaScript, B recalled Python, clearing A left B intact, and Map B forgot after the actual backend process restart. Mongo A recalled JavaScript across a different production backend PID.
+| Study preview | Saved plan | Interview coding rubric |
+|---|---|---|
+| [![Study preview](screenshots/week2-study-preview.png)](screenshots/week2-study-preview.png) | [![Saved plan](screenshots/week2-study-saved.png)](screenshots/week2-study-saved.png) | [![Coding rubric](screenshots/week2-interview-coding.png)](screenshots/week2-interview-coding.png) |
 
-## Restart, failure and browser evidence details
+| Approved project review | Memory tutor | Separate chats |
+|---|---|---|
+| [![Project review](screenshots/week2-project-approval.png)](screenshots/week2-project-approval.png) | [![Memory tutor](screenshots/week3-memory-tutor.png)](screenshots/week3-memory-tutor.png) | [![Separate chats](screenshots/week3-multi-chat.png)](screenshots/week3-multi-chat.png) |
 
-`scripts/process-client.js` forks the actual `week-3/src/server.js` production entrypoint with an ephemeral port and test MongoDB URI. The report records old/new process IDs, waits for old process exit, and starts another process. This proves backend process restart behavior; it does not claim the operating system restarted. The test MongoDB process is deliberately stopped only after exporting the raw records, and GET/chat return controlled 500 without false success.
+[![MongoDB history reopened after refresh](screenshots/week3-persistent-history.png)](screenshots/week3-persistent-history.png)
 
-Browser fixtures capture method, path, request body, status and response body for each test in `browser/`. They contain synthetic text and explicitly identify the model double. Screenshots intentionally show "Synthetic response for browser verification" rather than implying those browser replies came from Gemini. Initial testing found a preview regeneration/edit race; the editor waits during regeneration and the regression test confirms the edited text is saved.
+## Reproduce
+
+- `node scripts/verify.js`: backend/browser/build reports; real test MongoDB and controlled model doubles.
+- `npm run acceptance`: real Gemini evidence. Controlled empty/failing provider cases are labeled; database-outage cases stop the actual isolated MongoDB process. Backend restart cases terminate and start production backend processes.
+- `npm run screenshots`: real Gemini browser captures and sanitized exchanges. Requires root `.env` and installed Chrome. Browser-test screenshots go to ignored `test-results/` separately.
+
+Passing tests establish observed behavior, not guaranteed rubric marks or future model accuracy. Generated prose remains a human-reviewed draft. Local classroom constraints and write-consistency limits are documented in the weekly READMEs.
