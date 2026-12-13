@@ -20,6 +20,12 @@ Real Gemini responses, synthetic data. Click to enlarge.
 
 [Captured browser requests and responses](../docs/evidence/screenshots/requests.json). Regenerate with `npm run screenshots`.
 
+| Database documents | Validation and provider errors | Backend restart and retained memory |
+|---|---|---|
+| [![Conversation and Message records](../docs/evidence/screenshots/mongodb-documents.png)](../docs/evidence/screenshots/mongodb-documents.png) | [![HTTP 400 and 502](../docs/evidence/screenshots/http-error-responses.png)](../docs/evidence/screenshots/http-error-responses.png) | [![Backend restart proof](../docs/evidence/screenshots/backend-restart-recall.png)](../docs/evidence/screenshots/backend-restart-recall.png) |
+
+These are rendered reports of actual database queries and API exchanges, not Compass/terminal screenshots. [Raw proof and process IDs](../docs/evidence/screenshots/extra-proof.json). Regenerate with `npm run screenshots:proof`.
+
 ## Run from the repository root
 
 ```powershell

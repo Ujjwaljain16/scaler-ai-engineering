@@ -18,6 +18,8 @@ Real Gemini responses, synthetic data. Click to enlarge.
 
 [Preview before saving](../docs/evidence/screenshots/week2-study-preview.png) · [Captured browser requests and responses](../docs/evidence/screenshots/requests.json).
 
+[HTTP 400/502 error evidence](../docs/evidence/screenshots/http-error-responses.png) shows actual tutor API validation and provider failures; the accompanying [raw proof](../docs/evidence/screenshots/extra-proof.json) records the requests and responses.
+
 ## Run from the repository root
 
 Requires Node 22.12+, npm, a Gemini key and MongoDB. All commands below run from the root, not this folder.

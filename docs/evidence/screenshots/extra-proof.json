@@ -1,0 +1,140 @@
+{
+  "capturedAt": "2026-12-13T14:32:14.307Z",
+  "model": "gemini-2.5-flash",
+  "provenance": "Actual MongoDB queries and production backend HTTP responses. Screenshots render these records; Compass is not installed.",
+  "restart": {
+    "firstPid": 25384,
+    "secondPid": 17868,
+    "oldProcessExited": true,
+    "sameConversationId": "restart-proof-synthetic",
+    "first": {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "restart-proof-synthetic",
+        "prompt": "My preferred programming language is JavaScript. Acknowledge it in one sentence."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "restart-proof-synthetic",
+        "response": "Got it, we will be using JavaScript for our coding sessions!"
+      }
+    },
+    "retained": {
+      "method": "GET",
+      "path": "/api/conversations/restart-proof-synthetic/messages",
+      "request": null,
+      "status": 200,
+      "response": {
+        "conversationId": "restart-proof-synthetic",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My preferred programming language is JavaScript. Acknowledge it in one sentence."
+          },
+          {
+            "role": "assistant",
+            "content": "Got it, we will be using JavaScript for our coding sessions!"
+          }
+        ]
+      }
+    },
+    "followup": {
+      "method": "POST",
+      "path": "/api/tutor/chat",
+      "request": {
+        "conversationId": "restart-proof-synthetic",
+        "prompt": "Which programming language did I tell you I prefer? Reply in one sentence."
+      },
+      "status": 200,
+      "response": {
+        "conversationId": "restart-proof-synthetic",
+        "response": "You told me that your preferred programming language is JavaScript."
+      }
+    }
+  },
+  "documents": {
+    "conversationQuery": {
+      "_id": "restart-proof-synthetic"
+    },
+    "conversations": [
+      {
+        "_id": "restart-proof-synthetic",
+        "__v": 0,
+        "createdAt": "2026-12-13T14:32:17.429Z",
+        "title": "My preferred programming language is JavaScript. Acknowledge it in one sentence.",
+        "updatedAt": "2026-12-13T14:32:20.364Z"
+      }
+    ],
+    "messageQuery": {
+      "conversationId": "restart-proof-synthetic"
+    },
+    "sort": {
+      "createdAt": 1,
+      "_id": 1
+    },
+    "messages": [
+      {
+        "_id": "6b1eac71f1efeb0f84538430",
+        "conversationId": "restart-proof-synthetic",
+        "role": "user",
+        "content": "My preferred programming language is JavaScript. Acknowledge it in one sentence.",
+        "createdAt": "2026-12-13T14:32:17.436Z",
+        "__v": 0,
+        "updatedAt": "2026-12-13T14:32:17.445Z"
+      },
+      {
+        "_id": "6b1eac71f1efeb0f84538431",
+        "conversationId": "restart-proof-synthetic",
+        "role": "assistant",
+        "content": "Got it, we will be using JavaScript for our coding sessions!",
+        "createdAt": "2026-12-13T14:32:17.436Z",
+        "__v": 0,
+        "updatedAt": "2026-12-13T14:32:17.446Z"
+      },
+      {
+        "_id": "6b1eac744a3851f712cabb78",
+        "conversationId": "restart-proof-synthetic",
+        "role": "user",
+        "content": "Which programming language did I tell you I prefer? Reply in one sentence.",
+        "createdAt": "2026-12-13T14:32:20.371Z",
+        "__v": 0,
+        "updatedAt": "2026-12-13T14:32:20.381Z"
+      },
+      {
+        "_id": "6b1eac744a3851f712cabb79",
+        "conversationId": "restart-proof-synthetic",
+        "role": "assistant",
+        "content": "You told me that your preferred programming language is JavaScript.",
+        "createdAt": "2026-12-13T14:32:20.371Z",
+        "__v": 0,
+        "updatedAt": "2026-12-13T14:32:20.382Z"
+      }
+    ]
+  },
+  "invalid": {
+    "method": "POST",
+    "path": "/api/tutor/chat",
+    "request": {
+      "conversationId": "bad id",
+      "prompt": "Synthetic request"
+    },
+    "status": 400,
+    "response": {
+      "error": "conversationId: Invalid conversation ID"
+    }
+  },
+  "provider": {
+    "method": "POST",
+    "path": "/api/tutor/chat",
+    "request": {
+      "conversationId": "provider-proof",
+      "prompt": "Synthetic provider failure demonstration"
+    },
+    "status": 502,
+    "response": {
+      "error": "Model request failed or returned invalid text"
+    },
+    "setup": "Intentionally invalid provider credential; actual upstream rejection, not a spontaneous outage"
+  }
+}

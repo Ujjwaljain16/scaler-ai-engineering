@@ -9,7 +9,7 @@ All data is synthetic. Credentials are excluded. All six assignments and all six
 | Production builds | Both passed | [Week 2](build-week2.txt), [Week 3](build-week3.txt) |
 | Live acceptance | 71 HTTP checks, 30 real Gemini calls | [Readable report](live-acceptance.md), [JSON](live-acceptance.json) |
 | MongoDB persistence | Actual synthetic documents | [Database records](synthetic-database-records.json) |
-| Screenshots | Seven real-browser captures using Gemini | [Gallery](#screenshots), [captured exchanges](screenshots/requests.json) |
+| Screenshots | Seven live app screens and three API/database report captures | [Gallery](#screenshots), [app exchanges](screenshots/requests.json), [additional proof](screenshots/extra-proof.json) |
 
 ## Assignment coverage
 
@@ -36,10 +36,21 @@ Actual app screens with real Gemini responses and synthetic MongoDB data. Click 
 
 [![MongoDB history reopened after refresh](screenshots/week3-persistent-history.png)](screenshots/week3-persistent-history.png)
 
+### Database, errors and backend restart
+
+These three images render actual MongoDB query results and HTTP responses. They are explicitly labeled evidence reports, not native Compass or terminal screenshots. Compass is not installed on the capture machine. The 502 case uses an intentionally invalid provider credential to obtain a real upstream rejection; no credential is displayed.
+
+| MongoDB Conversation / Message records | HTTP 400 and 502 | Same conversation after a backend restart |
+|---|---|---|
+| [![Actual synthetic MongoDB documents](screenshots/mongodb-documents.png)](screenshots/mongodb-documents.png) | [![Validation and provider errors](screenshots/http-error-responses.png)](screenshots/http-error-responses.png) | [![New backend PID retains conversation memory](screenshots/backend-restart-recall.png)](screenshots/backend-restart-recall.png) |
+
+[Raw queries, responses and process IDs](screenshots/extra-proof.json). The restart capture asserts the old process exited, the new PID differs, two messages existed before the follow-up, and the reply recalls JavaScript with four messages stored afterward.
+
 ## Reproduce
 
 - `node scripts/verify.js`: backend/browser/build reports; real test MongoDB and controlled model doubles.
 - `npm run acceptance`: real Gemini evidence. Controlled empty/failing provider cases are labeled; database-outage cases stop the actual isolated MongoDB process. Backend restart cases terminate and start production backend processes.
 - `npm run screenshots`: real Gemini browser captures and sanitized exchanges. Requires root `.env` and installed Chrome. Browser-test screenshots go to ignored `test-results/` separately.
+- `npm run screenshots:proof`: capture database documents, HTTP 400/502 and actual backend restart/recall using isolated synthetic MongoDB and the production tutor backend. Two successful calls use real Gemini; the provider-error case uses an intentionally invalid credential.
 
 Passing tests establish observed behavior, not guaranteed rubric marks or future model accuracy. Generated prose remains a human-reviewed draft. Local classroom constraints and write-consistency limits are documented in the weekly READMEs.
